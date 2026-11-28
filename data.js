@@ -1,5 +1,5 @@
 window.SPRINT_SNAPSHOT = {
-  "capturedAt": "2026-11-28T09:30:05.913163+00:00",
+  "capturedAt": "2026-11-28T22:15:47.744701+00:00",
   "repo": "Aesthelity-Team/Aesthelity",
   "issues": [
     {
@@ -1867,6 +1867,15 @@ window.SPRINT_SNAPSHOT = {
         "url": "https://github.com/Aesthelity-Team/Aesthelity/tree/docs/update-sprint-table"
       },
       {
+        "name": "ingredient-explanations",
+        "sha": "3fa50d6d4ee3d0ee8f051c5164e64d3c9fe5c356",
+        "behind": 0,
+        "ahead": 6,
+        "kind": "branch",
+        "prNumber": null,
+        "url": "https://github.com/Aesthelity-Team/Aesthelity/tree/ingredient-explanations"
+      },
+      {
         "name": "main",
         "sha": "fe6bdec47b2a90c43a7c1dce2e43bcbffc32d786",
         "behind": 0,
@@ -1939,6 +1948,15 @@ window.SPRINT_SNAPSHOT = {
         "url": "https://github.com/Aesthelity-Team/Aesthelity/tree/profile-allergens"
       },
       {
+        "name": "recognized-ingredients",
+        "sha": "0e57582fb6a0235a2272d628ca3018b1e2a1e125",
+        "behind": 0,
+        "ahead": 5,
+        "kind": "branch",
+        "prNumber": null,
+        "url": "https://github.com/Aesthelity-Team/Aesthelity/tree/recognized-ingredients"
+      },
+      {
         "name": "sprint-2",
         "sha": "5479d6ed42c0a9d9b2b6665c17801e553f7427a3",
         "behind": 124,
@@ -1949,6 +1967,24 @@ window.SPRINT_SNAPSHOT = {
       }
     ],
     "commits": [
+      {
+        "sha": "3fa50d6d4ee3d0ee8f051c5164e64d3c9fe5c356",
+        "parents": [
+          "0e57582fb6a0235a2272d628ca3018b1e2a1e125"
+        ],
+        "author": "Mia Carter",
+        "date": "2026-11-28T05:40:51-08:00",
+        "subject": "Integrate source-verified AI research into routine analysis"
+      },
+      {
+        "sha": "0e57582fb6a0235a2272d628ca3018b1e2a1e125",
+        "parents": [
+          "7e51febc28bdc7b8c7c4b430f3d6559637e1a17e"
+        ],
+        "author": "Mia Carter",
+        "date": "2026-11-28T01:51:10-08:00",
+        "subject": "Add recognized-ingredient tier, why-gray logging and default no-applicable-rule result"
+      },
       {
         "sha": "7e51febc28bdc7b8c7c4b430f3d6559637e1a17e",
         "parents": [
@@ -3232,24 +3268,6 @@ window.SPRINT_SNAPSHOT = {
         "author": "Gaurav Pandey",
         "date": "2026-10-27T15:48:35-07:00",
         "subject": "Merge pull request #88 from Aesthelity-Team/82-firestore-catalog-setup"
-      },
-      {
-        "sha": "db44ffea14037cfe8c37a96f870fddd56ff9c553",
-        "parents": [
-          "ecf501c13c39504e1a7853ae5a2f6fcf625f5549"
-        ],
-        "author": "Belleairr",
-        "date": "2026-10-27T14:48:18-07:00",
-        "subject": "Fixed bugs in BE-04: Establish Firestore database and import product catalog #82"
-      },
-      {
-        "sha": "ecf501c13c39504e1a7853ae5a2f6fcf625f5549",
-        "parents": [
-          "1984aa28faeb27b636bd88c78a7347478bc8f15c"
-        ],
-        "author": "Belleairr",
-        "date": "2026-10-26T18:15:27-07:00",
-        "subject": "Finished BE-04: Establish Firestore database and import product catalog #82"
       }
     ],
     "limit": 140,
