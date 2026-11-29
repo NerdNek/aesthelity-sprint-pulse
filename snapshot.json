@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-11-29T09:31:46.449122+00:00",
+  "capturedAt": "2026-11-29T22:18:07.353277+00:00",
   "repo": "Aesthelity-Team/Aesthelity",
   "issues": [
     {
@@ -1868,9 +1868,9 @@
       },
       {
         "name": "ingredient-explanations",
-        "sha": "9ac77ac79728694858544716176b4314e5004333",
+        "sha": "0c34dec1090a232c148ab5e6c8b80130cd190bf8",
         "behind": 0,
-        "ahead": 9,
+        "ahead": 10,
         "kind": "branch",
         "prNumber": null,
         "url": "https://github.com/Aesthelity-Team/Aesthelity/tree/ingredient-explanations"
@@ -1967,6 +1967,15 @@
       }
     ],
     "commits": [
+      {
+        "sha": "0c34dec1090a232c148ab5e6c8b80130cd190bf8",
+        "parents": [
+          "9ac77ac79728694858544716176b4314e5004333"
+        ],
+        "author": "Mia Carter",
+        "date": "2026-11-29T02:18:45-08:00",
+        "subject": "Revert \"Save research on ingredient documents, add name cleanup to matcher, add unmatched-names report and reviewed alias list\""
+      },
       {
         "sha": "9ac77ac79728694858544716176b4314e5004333",
         "parents": [
@@ -3257,15 +3266,6 @@
         "author": "Najih Sherif",
         "date": "2026-10-27T21:50:09-07:00",
         "subject": "PD-02: Add manual entry, ingredient review, and local save UI"
-      },
-      {
-        "sha": "8e4a38b74d2a0b555544c6a10cd17ef5462e230b",
-        "parents": [
-          "f233327537fa49ef32eaea4f285f481a2de2a3e7"
-        ],
-        "author": "Najih Sherif",
-        "date": "2026-10-27T21:35:38-07:00",
-        "subject": "PD-02: Adapt manual products to draft AN-03 input contract"
       }
     ],
     "limit": 140,
