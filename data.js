@@ -1,5 +1,5 @@
 window.SPRINT_SNAPSHOT = {
-  "capturedAt": "2026-11-28T22:15:47.744701+00:00",
+  "capturedAt": "2026-11-29T09:31:46.449122+00:00",
   "repo": "Aesthelity-Team/Aesthelity",
   "issues": [
     {
@@ -1868,9 +1868,9 @@ window.SPRINT_SNAPSHOT = {
       },
       {
         "name": "ingredient-explanations",
-        "sha": "3fa50d6d4ee3d0ee8f051c5164e64d3c9fe5c356",
+        "sha": "9ac77ac79728694858544716176b4314e5004333",
         "behind": 0,
-        "ahead": 6,
+        "ahead": 9,
         "kind": "branch",
         "prNumber": null,
         "url": "https://github.com/Aesthelity-Team/Aesthelity/tree/ingredient-explanations"
@@ -1967,6 +1967,33 @@ window.SPRINT_SNAPSHOT = {
       }
     ],
     "commits": [
+      {
+        "sha": "9ac77ac79728694858544716176b4314e5004333",
+        "parents": [
+          "875dc655bfdcd3c3d1cf73dd4c9a947a0b3d96b5"
+        ],
+        "author": "Mia Carter",
+        "date": "2026-11-29T01:25:03-08:00",
+        "subject": "Save research on ingredient documents, add name cleanup to matcher, add unmatched-names report and reviewed alias list"
+      },
+      {
+        "sha": "875dc655bfdcd3c3d1cf73dd4c9a947a0b3d96b5",
+        "parents": [
+          "12e04d86dc5d450bc5c5bd9d25cbbd4285083891"
+        ],
+        "author": "Mia Carter",
+        "date": "2026-11-29T00:13:46-08:00",
+        "subject": "Turn on recognized-ingredient tier by default and add team .env example"
+      },
+      {
+        "sha": "12e04d86dc5d450bc5c5bd9d25cbbd4285083891",
+        "parents": [
+          "3fa50d6d4ee3d0ee8f051c5164e64d3c9fe5c356"
+        ],
+        "author": "Mia Carter",
+        "date": "2026-11-28T22:23:12-08:00",
+        "subject": "Add AI agent: research library, what-to-change cards, Haiku research"
+      },
       {
         "sha": "3fa50d6d4ee3d0ee8f051c5164e64d3c9fe5c356",
         "parents": [
@@ -3239,35 +3266,6 @@ window.SPRINT_SNAPSHOT = {
         "author": "Najih Sherif",
         "date": "2026-10-27T21:35:38-07:00",
         "subject": "PD-02: Adapt manual products to draft AN-03 input contract"
-      },
-      {
-        "sha": "f233327537fa49ef32eaea4f285f481a2de2a3e7",
-        "parents": [
-          "a9ac35bf92347563a3db6a53a699e7a7c3152542"
-        ],
-        "author": "Najih Sherif",
-        "date": "2026-10-27T21:34:00-07:00",
-        "subject": "PD-02: Persist manual products locally with atomic saves"
-      },
-      {
-        "sha": "a9ac35bf92347563a3db6a53a699e7a7c3152542",
-        "parents": [
-          "86de79f2ee313eedbbb5501e82b1b36d49a7ff71",
-          "fee57c7c3edc4825facfb840afc2bf8c614f24b4"
-        ],
-        "author": "Najih Sherif",
-        "date": "2026-10-27T21:31:38-07:00",
-        "subject": "Merge remote-tracking branch 'upstream/main' into fresh-start-2026-10-19"
-      },
-      {
-        "sha": "fee57c7c3edc4825facfb840afc2bf8c614f24b4",
-        "parents": [
-          "1984aa28faeb27b636bd88c78a7347478bc8f15c",
-          "db44ffea14037cfe8c37a96f870fddd56ff9c553"
-        ],
-        "author": "Gaurav Pandey",
-        "date": "2026-10-27T15:48:35-07:00",
-        "subject": "Merge pull request #88 from Aesthelity-Team/82-firestore-catalog-setup"
       }
     ],
     "limit": 140,
