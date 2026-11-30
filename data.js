@@ -1,5 +1,5 @@
 window.SPRINT_SNAPSHOT = {
-  "capturedAt": "2026-11-29T22:18:07.353277+00:00",
+  "capturedAt": "2026-11-30T10:41:00.231694+00:00",
   "repo": "Aesthelity-Team/Aesthelity",
   "issues": [
     {
@@ -1530,6 +1530,30 @@ window.SPRINT_SNAPSHOT = {
   "runs": [
     {
       "name": "iOS CI",
+      "branch": "ingredient-explanations",
+      "status": "completed",
+      "conclusion": "failure",
+      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/46340199613",
+      "createdAt": "2026-11-30T02:19:52Z"
+    },
+    {
+      "name": "Backend API checks",
+      "branch": "ingredient-explanations",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/46340199569",
+      "createdAt": "2026-11-30T02:19:52Z"
+    },
+    {
+      "name": "DATA-01 dataset checks",
+      "branch": "ingredient-explanations",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/46340199560",
+      "createdAt": "2026-11-30T02:19:52Z"
+    },
+    {
+      "name": "iOS CI",
       "branch": "main",
       "status": "completed",
       "conclusion": "failure",
@@ -1567,30 +1591,6 @@ window.SPRINT_SNAPSHOT = {
       "conclusion": "failure",
       "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/44403520503",
       "createdAt": "2026-11-18T21:38:15Z"
-    },
-    {
-      "name": "DATA-01 dataset checks",
-      "branch": "124-provider-deadline",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/44402943405",
-      "createdAt": "2026-11-18T21:34:54Z"
-    },
-    {
-      "name": "iOS CI",
-      "branch": "124-provider-deadline",
-      "status": "completed",
-      "conclusion": "failure",
-      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/44402943220",
-      "createdAt": "2026-11-18T21:34:54Z"
-    },
-    {
-      "name": "Backend API checks",
-      "branch": "124-provider-deadline",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/44402943216",
-      "createdAt": "2026-11-18T21:34:54Z"
     }
   ],
   "graph": {
@@ -1868,9 +1868,9 @@ window.SPRINT_SNAPSHOT = {
       },
       {
         "name": "ingredient-explanations",
-        "sha": "0c34dec1090a232c148ab5e6c8b80130cd190bf8",
+        "sha": "843704f2eb3dc832796662ee5e24d200c4f0537b",
         "behind": 0,
-        "ahead": 10,
+        "ahead": 11,
         "kind": "branch",
         "prNumber": null,
         "url": "https://github.com/Aesthelity-Team/Aesthelity/tree/ingredient-explanations"
@@ -1939,6 +1939,15 @@ window.SPRINT_SNAPSHOT = {
         "url": "https://github.com/Aesthelity-Team/Aesthelity/tree/pl-04-api-data-contract"
       },
       {
+        "name": "PR #129 \u00b7 Aesthelity-Team/ingredient-explanations",
+        "sha": "843704f2eb3dc832796662ee5e24d200c4f0537b",
+        "behind": 0,
+        "ahead": 11,
+        "kind": "pull-request",
+        "prNumber": 129,
+        "url": "https://github.com/Aesthelity-Team/Aesthelity/pull/129"
+      },
+      {
         "name": "profile-allergens",
         "sha": "3a699c900ab4deeb6b517416ffed73c19781918f",
         "behind": 0,
@@ -1967,6 +1976,15 @@ window.SPRINT_SNAPSHOT = {
       }
     ],
     "commits": [
+      {
+        "sha": "843704f2eb3dc832796662ee5e24d200c4f0537b",
+        "parents": [
+          "0c34dec1090a232c148ab5e6c8b80130cd190bf8"
+        ],
+        "author": "Mia Carter",
+        "date": "2026-11-29T18:13:44-08:00",
+        "subject": "Add AI ingredient resolving, ingredient profiles, saved product lists and new ingredient cards"
+      },
       {
         "sha": "0c34dec1090a232c148ab5e6c8b80130cd190bf8",
         "parents": [
@@ -3257,15 +3275,6 @@ window.SPRINT_SNAPSHOT = {
         "author": "Liza Grande",
         "date": "2026-10-22T12:28:52-07:00",
         "subject": "resolves RT-03: Routine persistence. Routine is saved and available when user leaves app."
-      },
-      {
-        "sha": "9ddc53ecbed58b31c8dbb9f3a6c6a509b8e8b798",
-        "parents": [
-          "8e4a38b74d2a0b555544c6a10cd17ef5462e230b"
-        ],
-        "author": "Najih Sherif",
-        "date": "2026-10-27T21:50:09-07:00",
-        "subject": "PD-02: Add manual entry, ingredient review, and local save UI"
       }
     ],
     "limit": 140,
