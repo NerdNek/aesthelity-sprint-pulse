@@ -1,5 +1,5 @@
 window.SPRINT_SNAPSHOT = {
-  "capturedAt": "2026-11-30T10:41:00.231694+00:00",
+  "capturedAt": "2026-12-01T06:14:08.851060+00:00",
   "repo": "Aesthelity-Team/Aesthelity",
   "issues": [
     {
@@ -1529,6 +1529,54 @@ window.SPRINT_SNAPSHOT = {
   ],
   "runs": [
     {
+      "name": "Backend API checks",
+      "branch": "ingredient-explanations",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/46560210300",
+      "createdAt": "2026-12-01T02:19:40Z"
+    },
+    {
+      "name": "DATA-01 dataset checks",
+      "branch": "ingredient-explanations",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/46560210290",
+      "createdAt": "2026-12-01T02:19:40Z"
+    },
+    {
+      "name": "iOS CI",
+      "branch": "ingredient-explanations",
+      "status": "completed",
+      "conclusion": "failure",
+      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/46560210219",
+      "createdAt": "2026-12-01T02:19:40Z"
+    },
+    {
+      "name": "DATA-01 dataset checks",
+      "branch": "ingredient-explanations",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/46559744056",
+      "createdAt": "2026-12-01T02:15:56Z"
+    },
+    {
+      "name": "iOS CI",
+      "branch": "ingredient-explanations",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/46559743992",
+      "createdAt": "2026-12-01T02:15:56Z"
+    },
+    {
+      "name": "Backend API checks",
+      "branch": "ingredient-explanations",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/46559743948",
+      "createdAt": "2026-12-01T02:15:56Z"
+    },
+    {
       "name": "iOS CI",
       "branch": "ingredient-explanations",
       "status": "completed",
@@ -1543,54 +1591,6 @@ window.SPRINT_SNAPSHOT = {
       "conclusion": "success",
       "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/46340199569",
       "createdAt": "2026-11-30T02:19:52Z"
-    },
-    {
-      "name": "DATA-01 dataset checks",
-      "branch": "ingredient-explanations",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/46340199560",
-      "createdAt": "2026-11-30T02:19:52Z"
-    },
-    {
-      "name": "iOS CI",
-      "branch": "main",
-      "status": "completed",
-      "conclusion": "failure",
-      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/44404533545",
-      "createdAt": "2026-11-18T21:44:15Z"
-    },
-    {
-      "name": "DATA-01 dataset checks",
-      "branch": "main",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/44404533334",
-      "createdAt": "2026-11-18T21:44:15Z"
-    },
-    {
-      "name": "Backend API checks",
-      "branch": "main",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/44404533114",
-      "createdAt": "2026-11-18T21:44:15Z"
-    },
-    {
-      "name": "iOS CI",
-      "branch": "main",
-      "status": "completed",
-      "conclusion": "cancelled",
-      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/44404384342",
-      "createdAt": "2026-11-18T21:43:23Z"
-    },
-    {
-      "name": "iOS CI",
-      "branch": "40-remove-mock-safety-claims",
-      "status": "completed",
-      "conclusion": "failure",
-      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/44403520503",
-      "createdAt": "2026-11-18T21:38:15Z"
     }
   ],
   "graph": {
@@ -1822,6 +1822,15 @@ window.SPRINT_SNAPSHOT = {
         "url": "https://github.com/Aesthelity-Team/Aesthelity/tree/agent-mode"
       },
       {
+        "name": "agent-redesign",
+        "sha": "1381cb03edcdd8ccc13bcfb303a266c6bb47ad01",
+        "behind": 0,
+        "ahead": 14,
+        "kind": "branch",
+        "prNumber": null,
+        "url": "https://github.com/Aesthelity-Team/Aesthelity/tree/agent-redesign"
+      },
+      {
         "name": "an-02-approved-rules",
         "sha": "f2b178a202d7b929937cdca121fc1ee525fff2b2",
         "behind": 82,
@@ -1868,9 +1877,9 @@ window.SPRINT_SNAPSHOT = {
       },
       {
         "name": "ingredient-explanations",
-        "sha": "843704f2eb3dc832796662ee5e24d200c4f0537b",
+        "sha": "cb3fe623c3e1a9c786e9c839bd99ba3da665adbb",
         "behind": 0,
-        "ahead": 11,
+        "ahead": 12,
         "kind": "branch",
         "prNumber": null,
         "url": "https://github.com/Aesthelity-Team/Aesthelity/tree/ingredient-explanations"
@@ -1940,9 +1949,9 @@ window.SPRINT_SNAPSHOT = {
       },
       {
         "name": "PR #129 \u00b7 Aesthelity-Team/ingredient-explanations",
-        "sha": "843704f2eb3dc832796662ee5e24d200c4f0537b",
+        "sha": "cb3fe623c3e1a9c786e9c839bd99ba3da665adbb",
         "behind": 0,
-        "ahead": 11,
+        "ahead": 12,
         "kind": "pull-request",
         "prNumber": 129,
         "url": "https://github.com/Aesthelity-Team/Aesthelity/pull/129"
@@ -1976,6 +1985,33 @@ window.SPRINT_SNAPSHOT = {
       }
     ],
     "commits": [
+      {
+        "sha": "1381cb03edcdd8ccc13bcfb303a266c6bb47ad01",
+        "parents": [
+          "cf79f748caf7fc50a9e29d8e10454f4ed2fa7a32"
+        ],
+        "author": "Mia Carter",
+        "date": "2026-11-30T18:59:54-08:00",
+        "subject": "Redesign: code decides findings, AI only words them; drop OpenRouter and agent mode"
+      },
+      {
+        "sha": "cf79f748caf7fc50a9e29d8e10454f4ed2fa7a32",
+        "parents": [
+          "cb3fe623c3e1a9c786e9c839bd99ba3da665adbb"
+        ],
+        "author": "Mia Carter",
+        "date": "2026-11-30T18:41:33-08:00",
+        "subject": "Add final safety check that re-verifies allergens, completeness and labels"
+      },
+      {
+        "sha": "cb3fe623c3e1a9c786e9c839bd99ba3da665adbb",
+        "parents": [
+          "843704f2eb3dc832796662ee5e24d200c4f0537b"
+        ],
+        "author": "Mia Carter",
+        "date": "2026-11-30T18:19:27-08:00",
+        "subject": "Address review on #129: allergens, neutral card, cache, defaults, SSRF"
+      },
       {
         "sha": "843704f2eb3dc832796662ee5e24d200c4f0537b",
         "parents": [
@@ -3247,34 +3283,6 @@ window.SPRINT_SNAPSHOT = {
         "author": "Liza Grande",
         "date": "2026-10-27T21:23:59-07:00",
         "subject": "Complete User Story PD-01: Product Catalog Selection & Ingredient Guidance"
-      },
-      {
-        "sha": "95effa8d212ca52abcb0d66c5ba5619e4d220fd1",
-        "parents": [
-          "7d89561d44244b9cee64a79290cc3203e1a912b4"
-        ],
-        "author": "Liza Grande",
-        "date": "2026-10-27T20:36:31-07:00",
-        "subject": "Update RT-03 after database integration"
-      },
-      {
-        "sha": "7d89561d44244b9cee64a79290cc3203e1a912b4",
-        "parents": [
-          "7fd7f24b5b4f844d3bacdb9f79958c61f783dc06",
-          "fee57c7c3edc4825facfb840afc2bf8c614f24b4"
-        ],
-        "author": "Liza Grande",
-        "date": "2026-10-27T19:43:39-07:00",
-        "subject": "Merge remote-tracking branch 'upstream/main' into sprint-2"
-      },
-      {
-        "sha": "7fd7f24b5b4f844d3bacdb9f79958c61f783dc06",
-        "parents": [
-          "1984aa28faeb27b636bd88c78a7347478bc8f15c"
-        ],
-        "author": "Liza Grande",
-        "date": "2026-10-22T12:28:52-07:00",
-        "subject": "resolves RT-03: Routine persistence. Routine is saved and available when user leaves app."
       }
     ],
     "limit": 140,
