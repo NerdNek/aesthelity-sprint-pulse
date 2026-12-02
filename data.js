@@ -1,5 +1,5 @@
 window.SPRINT_SNAPSHOT = {
-  "capturedAt": "2026-12-01T06:14:08.851060+00:00",
+  "capturedAt": "2026-12-02T13:18:40.911266+00:00",
   "repo": "Aesthelity-Team/Aesthelity",
   "issues": [
     {
@@ -1099,11 +1099,14 @@ window.SPRINT_SNAPSHOT = {
       "sprint": "later-queue",
       "state": "OPEN",
       "url": "https://github.com/Aesthelity-Team/Aesthelity/issues/41",
-      "owners": [],
+      "owners": [
+        "Belleairr",
+        "najihsherif"
+      ],
       "points": 3,
       "proposed": false,
       "closedAt": null,
-      "updatedAt": "2026-10-05T07:36:50Z",
+      "updatedAt": "2026-12-01T10:01:48Z",
       "prs": [],
       "module": "LB"
     },
@@ -1114,11 +1117,15 @@ window.SPRINT_SNAPSHOT = {
       "sprint": "later-queue",
       "state": "OPEN",
       "url": "https://github.com/Aesthelity-Team/Aesthelity/issues/42",
-      "owners": [],
+      "owners": [
+        "Belleairr",
+        "miacarter04",
+        "najihsherif"
+      ],
       "points": 5,
       "proposed": false,
       "closedAt": null,
-      "updatedAt": "2026-10-05T07:37:29Z",
+      "updatedAt": "2026-12-01T10:02:24Z",
       "prs": [],
       "module": "SC"
     },
@@ -1129,11 +1136,14 @@ window.SPRINT_SNAPSHOT = {
       "sprint": "later-queue",
       "state": "OPEN",
       "url": "https://github.com/Aesthelity-Team/Aesthelity/issues/43",
-      "owners": [],
+      "owners": [
+        "lizagrande",
+        "miacarter04"
+      ],
       "points": 9,
       "proposed": false,
       "closedAt": null,
-      "updatedAt": "2026-10-05T07:40:24Z",
+      "updatedAt": "2026-12-01T10:03:06Z",
       "prs": [],
       "module": "JR"
     },
@@ -1144,11 +1154,14 @@ window.SPRINT_SNAPSHOT = {
       "sprint": "later-queue",
       "state": "OPEN",
       "url": "https://github.com/Aesthelity-Team/Aesthelity/issues/44",
-      "owners": [],
+      "owners": [
+        "lizagrande",
+        "najihsherif"
+      ],
       "points": 5,
       "proposed": false,
       "closedAt": null,
-      "updatedAt": "2026-10-05T07:41:19Z",
+      "updatedAt": "2026-12-01T10:03:40Z",
       "prs": [],
       "module": "EX"
     },
@@ -1159,12 +1172,32 @@ window.SPRINT_SNAPSHOT = {
       "sprint": "later-queue",
       "state": "OPEN",
       "url": "https://github.com/Aesthelity-Team/Aesthelity/issues/45",
-      "owners": [],
+      "owners": [
+        "lizagrande",
+        "miacarter04"
+      ],
       "points": 6,
       "proposed": false,
       "closedAt": null,
-      "updatedAt": "2026-10-05T07:41:57Z",
-      "prs": [],
+      "updatedAt": "2026-12-01T21:41:15Z",
+      "prs": [
+        {
+          "number": 131,
+          "title": "Add Settings & Privacy: sign-out save/erase, account copy, current routines, reminders (#45)",
+          "state": "OPEN",
+          "url": "https://github.com/Aesthelity-Team/Aesthelity/pull/131",
+          "review": "REVIEW_REQUIRED",
+          "ci": "failed",
+          "checks": [
+            {
+              "name": "Build and unit test",
+              "result": "FAILURE"
+            }
+          ],
+          "basis": "GitHub closing reference",
+          "author": "miacarter04"
+        }
+      ],
       "module": "PF"
     },
     {
@@ -1174,11 +1207,15 @@ window.SPRINT_SNAPSHOT = {
       "sprint": "later-queue",
       "state": "OPEN",
       "url": "https://github.com/Aesthelity-Team/Aesthelity/issues/46",
-      "owners": [],
+      "owners": [
+        "Belleairr",
+        "NerdNek",
+        "najihsherif"
+      ],
       "points": 10,
       "proposed": false,
       "closedAt": null,
-      "updatedAt": "2026-10-05T07:42:47Z",
+      "updatedAt": "2026-12-01T10:05:09Z",
       "prs": [],
       "module": "QA"
     },
@@ -1264,11 +1301,14 @@ window.SPRINT_SNAPSHOT = {
       "sprint": "sprint-4",
       "state": "OPEN",
       "url": "https://github.com/Aesthelity-Team/Aesthelity/issues/52",
-      "owners": [],
+      "owners": [
+        "lizagrande",
+        "najihsherif"
+      ],
       "points": 5,
       "proposed": false,
       "closedAt": null,
-      "updatedAt": "2026-10-05T07:09:14Z",
+      "updatedAt": "2026-12-01T10:04:31Z",
       "prs": [],
       "module": "QA"
     },
@@ -1513,7 +1553,7 @@ window.SPRINT_SNAPSHOT = {
       "title": "Sprint 4: Build AI Agent for Routine Analysis",
       "code": "#128",
       "sprint": "sprint-4",
-      "state": "OPEN",
+      "state": "CLOSED",
       "url": "https://github.com/Aesthelity-Team/Aesthelity/issues/128",
       "owners": [
         "Belleairr",
@@ -1521,13 +1561,69 @@ window.SPRINT_SNAPSHOT = {
       ],
       "points": 8,
       "proposed": false,
-      "closedAt": null,
-      "updatedAt": "2026-11-19T07:55:52Z",
+      "closedAt": "2026-12-01T10:08:31Z",
+      "updatedAt": "2026-12-01T10:08:31Z",
       "prs": [],
       "module": "#128"
     }
   ],
   "runs": [
+    {
+      "name": "iOS CI",
+      "branch": "settings-and-privacy",
+      "status": "completed",
+      "conclusion": "failure",
+      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/46751625896",
+      "createdAt": "2026-12-01T21:41:19Z"
+    },
+    {
+      "name": "Backend API checks",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/46619299707",
+      "createdAt": "2026-12-01T09:43:10Z"
+    },
+    {
+      "name": "iOS CI",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/46619299706",
+      "createdAt": "2026-12-01T09:43:10Z"
+    },
+    {
+      "name": "DATA-01 dataset checks",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/46619299664",
+      "createdAt": "2026-12-01T09:43:10Z"
+    },
+    {
+      "name": "Backend API checks",
+      "branch": "ingredient-explanations",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/46614489828",
+      "createdAt": "2026-12-01T09:14:30Z"
+    },
+    {
+      "name": "DATA-01 dataset checks",
+      "branch": "ingredient-explanations",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/46614484542",
+      "createdAt": "2026-12-01T09:14:28Z"
+    },
+    {
+      "name": "iOS CI",
+      "branch": "ingredient-explanations",
+      "status": "completed",
+      "conclusion": "failure",
+      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/46614484529",
+      "createdAt": "2026-12-01T09:14:28Z"
+    },
     {
       "name": "Backend API checks",
       "branch": "ingredient-explanations",
@@ -1535,62 +1631,6 @@ window.SPRINT_SNAPSHOT = {
       "conclusion": "success",
       "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/46560210300",
       "createdAt": "2026-12-01T02:19:40Z"
-    },
-    {
-      "name": "DATA-01 dataset checks",
-      "branch": "ingredient-explanations",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/46560210290",
-      "createdAt": "2026-12-01T02:19:40Z"
-    },
-    {
-      "name": "iOS CI",
-      "branch": "ingredient-explanations",
-      "status": "completed",
-      "conclusion": "failure",
-      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/46560210219",
-      "createdAt": "2026-12-01T02:19:40Z"
-    },
-    {
-      "name": "DATA-01 dataset checks",
-      "branch": "ingredient-explanations",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/46559744056",
-      "createdAt": "2026-12-01T02:15:56Z"
-    },
-    {
-      "name": "iOS CI",
-      "branch": "ingredient-explanations",
-      "status": "completed",
-      "conclusion": "cancelled",
-      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/46559743992",
-      "createdAt": "2026-12-01T02:15:56Z"
-    },
-    {
-      "name": "Backend API checks",
-      "branch": "ingredient-explanations",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/46559743948",
-      "createdAt": "2026-12-01T02:15:56Z"
-    },
-    {
-      "name": "iOS CI",
-      "branch": "ingredient-explanations",
-      "status": "completed",
-      "conclusion": "failure",
-      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/46340199613",
-      "createdAt": "2026-11-30T02:19:52Z"
-    },
-    {
-      "name": "Backend API checks",
-      "branch": "ingredient-explanations",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/46340199569",
-      "createdAt": "2026-11-30T02:19:52Z"
     }
   ],
   "graph": {
@@ -1599,7 +1639,7 @@ window.SPRINT_SNAPSHOT = {
       {
         "name": "1-curated-demo-product-set",
         "sha": "212ccc5083adcc50058db9f0e263a5213e52e5cd",
-        "behind": 159,
+        "behind": 173,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1608,7 +1648,7 @@ window.SPRINT_SNAPSHOT = {
       {
         "name": "10-rt-01-sample-am-pm-routines",
         "sha": "19064b713badc0748d66ea501baf93b6fc2f9b9b",
-        "behind": 153,
+        "behind": 167,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1617,7 +1657,7 @@ window.SPRINT_SNAPSHOT = {
       {
         "name": "103-be01-backend-auth",
         "sha": "644ce6b16c6a0a0e62f58c5e9575dceda13db1f0",
-        "behind": 81,
+        "behind": 95,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1626,7 +1666,7 @@ window.SPRINT_SNAPSHOT = {
       {
         "name": "114-demo-references",
         "sha": "ef62e17d3f2c3014d5cfbe9580abe97797a72168",
-        "behind": 30,
+        "behind": 44,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1635,7 +1675,7 @@ window.SPRINT_SNAPSHOT = {
       {
         "name": "114-ios-findings",
         "sha": "672de38667364a7991d9a522e49f9f6bac0aa7c6",
-        "behind": 37,
+        "behind": 51,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1644,7 +1684,7 @@ window.SPRINT_SNAPSHOT = {
       {
         "name": "114-wire-ai-analysis",
         "sha": "d5c9a0a1e6f7b71b353d26ddf252bfe830ef5943",
-        "behind": 36,
+        "behind": 50,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1653,7 +1693,7 @@ window.SPRINT_SNAPSHOT = {
       {
         "name": "117-plain-language-results",
         "sha": "47131186bded1b7f1ae7928d1159bbd2d8a9688b",
-        "behind": 28,
+        "behind": 42,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1662,7 +1702,7 @@ window.SPRINT_SNAPSHOT = {
       {
         "name": "124-provider-deadline",
         "sha": "adea95f6f68068be775f5986dca9f4003c451793",
-        "behind": 4,
+        "behind": 18,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1671,7 +1711,7 @@ window.SPRINT_SNAPSHOT = {
       {
         "name": "23-an03-input-prep",
         "sha": "c6abb828fedc5f133adf9f608a1797c1a8746c51",
-        "behind": 94,
+        "behind": 108,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1680,7 +1720,7 @@ window.SPRINT_SNAPSHOT = {
       {
         "name": "26-an06-layering-explanation",
         "sha": "358269e114a9fa778cc01d362e342cd1fcfe3895",
-        "behind": 21,
+        "behind": 35,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1689,7 +1729,7 @@ window.SPRINT_SNAPSHOT = {
       {
         "name": "28-backend-data-isolation",
         "sha": "4bcb13b55b010a82da01f37c7340be3b6d60345b",
-        "behind": 73,
+        "behind": 87,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1698,7 +1738,7 @@ window.SPRINT_SNAPSHOT = {
       {
         "name": "29-authenticated-api",
         "sha": "3076c2f4c719f676514c80673751bfde85888482",
-        "behind": 45,
+        "behind": 59,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1707,7 +1747,7 @@ window.SPRINT_SNAPSHOT = {
       {
         "name": "3-on-01-welcome-first-use",
         "sha": "734741c14ecba313382e3d002020b0014e7e27c9",
-        "behind": 163,
+        "behind": 177,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1716,7 +1756,7 @@ window.SPRINT_SNAPSHOT = {
       {
         "name": "40-qa02-integration-verification",
         "sha": "af85772ba1f85ffcbc7a8280821c5a44ff15f06d",
-        "behind": 20,
+        "behind": 34,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1725,7 +1765,7 @@ window.SPRINT_SNAPSHOT = {
       {
         "name": "40-remove-mock-safety-claims",
         "sha": "09c4daaa36d07ad41438124055689471c8b1c4ad",
-        "behind": 3,
+        "behind": 17,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1734,7 +1774,7 @@ window.SPRINT_SNAPSHOT = {
       {
         "name": "82-firestore-catalog-setup",
         "sha": "db44ffea14037cfe8c37a96f870fddd56ff9c553",
-        "behind": 129,
+        "behind": 143,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1743,7 +1783,7 @@ window.SPRINT_SNAPSHOT = {
       {
         "name": "96-harden-analysis-entry",
         "sha": "39378714ed354a662a4b45c78a3ed3d837d664ef",
-        "behind": 82,
+        "behind": 96,
         "ahead": 2,
         "kind": "branch",
         "prNumber": null,
@@ -1752,7 +1792,7 @@ window.SPRINT_SNAPSHOT = {
       {
         "name": "97-ai-analysis-contract",
         "sha": "5cbf3d074557367ca526264d6a059250b0ab1e52",
-        "behind": 82,
+        "behind": 96,
         "ahead": 1,
         "kind": "branch",
         "prNumber": null,
@@ -1761,7 +1801,7 @@ window.SPRINT_SNAPSHOT = {
       {
         "name": "98-ai-ingredient-normalization",
         "sha": "c604c99fffab2663bec74c9c060728513e198d46",
-        "behind": 81,
+        "behind": 95,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1770,7 +1810,7 @@ window.SPRINT_SNAPSHOT = {
       {
         "name": "98-alias-mappings",
         "sha": "b08df88d9ae641dd5ad38f796b76f5dbe75f40fa",
-        "behind": 53,
+        "behind": 67,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1779,7 +1819,7 @@ window.SPRINT_SNAPSHOT = {
       {
         "name": "99-ai-analysis-engine",
         "sha": "b5afa1a093a8136fbdf5a829145b5c37f28b3733",
-        "behind": 48,
+        "behind": 62,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1788,7 +1828,7 @@ window.SPRINT_SNAPSHOT = {
       {
         "name": "Belleairr-DevNotes",
         "sha": "d9412faa96d5bab242672bfd70a1a92ede88a2ee",
-        "behind": 185,
+        "behind": 199,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1797,7 +1837,7 @@ window.SPRINT_SNAPSHOT = {
       {
         "name": "Belleairr-Unfinished-but-Updated-README",
         "sha": "00dea3404e93f896754c15369371adcb6da79193",
-        "behind": 181,
+        "behind": 195,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1806,7 +1846,7 @@ window.SPRINT_SNAPSHOT = {
       {
         "name": "Belleairr-updated-sprint-tabel",
         "sha": "f1be2cfaedba6b5b250067e7de5c734b9dd0e8aa",
-        "behind": 183,
+        "behind": 197,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1815,8 +1855,8 @@ window.SPRINT_SNAPSHOT = {
       {
         "name": "agent-mode",
         "sha": "7e51febc28bdc7b8c7c4b430f3d6559637e1a17e",
-        "behind": 0,
-        "ahead": 4,
+        "behind": 10,
+        "ahead": 0,
         "kind": "branch",
         "prNumber": null,
         "url": "https://github.com/Aesthelity-Team/Aesthelity/tree/agent-mode"
@@ -1824,8 +1864,8 @@ window.SPRINT_SNAPSHOT = {
       {
         "name": "agent-redesign",
         "sha": "1381cb03edcdd8ccc13bcfb303a266c6bb47ad01",
-        "behind": 0,
-        "ahead": 14,
+        "behind": 2,
+        "ahead": 2,
         "kind": "branch",
         "prNumber": null,
         "url": "https://github.com/Aesthelity-Team/Aesthelity/tree/agent-redesign"
@@ -1833,7 +1873,7 @@ window.SPRINT_SNAPSHOT = {
       {
         "name": "an-02-approved-rules",
         "sha": "f2b178a202d7b929937cdca121fc1ee525fff2b2",
-        "behind": 82,
+        "behind": 96,
         "ahead": 1,
         "kind": "branch",
         "prNumber": null,
@@ -1842,7 +1882,7 @@ window.SPRINT_SNAPSHOT = {
       {
         "name": "an-04-plain-language",
         "sha": "dd297314bdb85ce82fbd196c9127d433b4f136b6",
-        "behind": 52,
+        "behind": 66,
         "ahead": 1,
         "kind": "branch",
         "prNumber": null,
@@ -1851,8 +1891,8 @@ window.SPRINT_SNAPSHOT = {
       {
         "name": "anthropic-agent",
         "sha": "6ff6c9cb3adb14d29732612f2e5640dce5d02fbe",
-        "behind": 0,
-        "ahead": 2,
+        "behind": 12,
+        "ahead": 0,
         "kind": "branch",
         "prNumber": null,
         "url": "https://github.com/Aesthelity-Team/Aesthelity/tree/anthropic-agent"
@@ -1860,7 +1900,7 @@ window.SPRINT_SNAPSHOT = {
       {
         "name": "codex/simplify-ios-ci",
         "sha": "cfe26a876194e53d35ab844cb4caa2777fae6bee",
-        "behind": 131,
+        "behind": 145,
         "ahead": 3,
         "kind": "branch",
         "prNumber": null,
@@ -1869,7 +1909,7 @@ window.SPRINT_SNAPSHOT = {
       {
         "name": "docs/update-sprint-table",
         "sha": "07c24557ce36b22baacb9b24d631cd6329f59c91",
-        "behind": 186,
+        "behind": 200,
         "ahead": 1,
         "kind": "branch",
         "prNumber": null,
@@ -1877,16 +1917,25 @@ window.SPRINT_SNAPSHOT = {
       },
       {
         "name": "ingredient-explanations",
-        "sha": "cb3fe623c3e1a9c786e9c839bd99ba3da665adbb",
-        "behind": 0,
-        "ahead": 12,
+        "sha": "35d4a08f19e6bd3fc74676c5941ba04e9212c527",
+        "behind": 1,
+        "ahead": 0,
         "kind": "branch",
         "prNumber": null,
         "url": "https://github.com/Aesthelity-Team/Aesthelity/tree/ingredient-explanations"
       },
       {
+        "name": "lb01-library-backend",
+        "sha": "79a5c11ebe7d0d8b3f1dbeb6033de6bd7b736263",
+        "behind": 0,
+        "ahead": 1,
+        "kind": "branch",
+        "prNumber": null,
+        "url": "https://github.com/Aesthelity-Team/Aesthelity/tree/lb01-library-backend"
+      },
+      {
         "name": "main",
-        "sha": "fe6bdec47b2a90c43a7c1dce2e43bcbffc32d786",
+        "sha": "80b27a390984d77c629dc9146d2389b11709ef45",
         "behind": 0,
         "ahead": 0,
         "kind": "branch",
@@ -1896,7 +1945,7 @@ window.SPRINT_SNAPSHOT = {
       {
         "name": "mia/an02-firestore-clean",
         "sha": "bf10e615d5c5d7c99b63432ad3be6440f8b5d642",
-        "behind": 71,
+        "behind": 85,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1905,7 +1954,7 @@ window.SPRINT_SNAPSHOT = {
       {
         "name": "mia/an02-firestore-references",
         "sha": "b6b7d69320d360b3f0749d63914416e84229a69a",
-        "behind": 77,
+        "behind": 91,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1914,7 +1963,7 @@ window.SPRINT_SNAPSHOT = {
       {
         "name": "mia/an05-analysis-coverage",
         "sha": "f6aa21393b84638f616d752fd5c796b3e4866916",
-        "behind": 8,
+        "behind": 22,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1923,7 +1972,7 @@ window.SPRINT_SNAPSHOT = {
       {
         "name": "mia/google-password-reset",
         "sha": "0f76d89789def307fd52b44f9d36f19566451841",
-        "behind": 79,
+        "behind": 93,
         "ahead": 2,
         "kind": "branch",
         "prNumber": null,
@@ -1932,7 +1981,7 @@ window.SPRINT_SNAPSHOT = {
       {
         "name": "mia/liza-auth-base",
         "sha": "84f53e96477afb6d70254ec4b68faa060c6a470f",
-        "behind": 79,
+        "behind": 93,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1941,26 +1990,26 @@ window.SPRINT_SNAPSHOT = {
       {
         "name": "pl-04-api-data-contract",
         "sha": "6765dd4b0358c603bb20d6a3e8ac94c99532b4c5",
-        "behind": 127,
+        "behind": 141,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
         "url": "https://github.com/Aesthelity-Team/Aesthelity/tree/pl-04-api-data-contract"
       },
       {
-        "name": "PR #129 \u00b7 Aesthelity-Team/ingredient-explanations",
-        "sha": "cb3fe623c3e1a9c786e9c839bd99ba3da665adbb",
-        "behind": 0,
-        "ahead": 12,
+        "name": "PR #131 \u00b7 Aesthelity-Team/settings-and-privacy",
+        "sha": "69f0d909fc5fb5252207718901439d1ef1fc9360",
+        "behind": 1,
+        "ahead": 1,
         "kind": "pull-request",
-        "prNumber": 129,
-        "url": "https://github.com/Aesthelity-Team/Aesthelity/pull/129"
+        "prNumber": 131,
+        "url": "https://github.com/Aesthelity-Team/Aesthelity/pull/131"
       },
       {
         "name": "profile-allergens",
         "sha": "3a699c900ab4deeb6b517416ffed73c19781918f",
-        "behind": 0,
-        "ahead": 3,
+        "behind": 11,
+        "ahead": 0,
         "kind": "branch",
         "prNumber": null,
         "url": "https://github.com/Aesthelity-Team/Aesthelity/tree/profile-allergens"
@@ -1968,16 +2017,25 @@ window.SPRINT_SNAPSHOT = {
       {
         "name": "recognized-ingredients",
         "sha": "0e57582fb6a0235a2272d628ca3018b1e2a1e125",
-        "behind": 0,
-        "ahead": 5,
+        "behind": 9,
+        "ahead": 0,
         "kind": "branch",
         "prNumber": null,
         "url": "https://github.com/Aesthelity-Team/Aesthelity/tree/recognized-ingredients"
       },
       {
+        "name": "settings-and-privacy",
+        "sha": "69f0d909fc5fb5252207718901439d1ef1fc9360",
+        "behind": 1,
+        "ahead": 1,
+        "kind": "branch",
+        "prNumber": null,
+        "url": "https://github.com/Aesthelity-Team/Aesthelity/tree/settings-and-privacy"
+      },
+      {
         "name": "sprint-2",
         "sha": "5479d6ed42c0a9d9b2b6665c17801e553f7427a3",
-        "behind": 124,
+        "behind": 138,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1985,6 +2043,43 @@ window.SPRINT_SNAPSHOT = {
       }
     ],
     "commits": [
+      {
+        "sha": "79a5c11ebe7d0d8b3f1dbeb6033de6bd7b736263",
+        "parents": [
+          "80b27a390984d77c629dc9146d2389b11709ef45"
+        ],
+        "author": "Belleairr",
+        "date": "2026-12-02T01:00:35-08:00",
+        "subject": "Add LB-01 user product library backend endpoints and tests (#41)"
+      },
+      {
+        "sha": "80b27a390984d77c629dc9146d2389b11709ef45",
+        "parents": [
+          "fe6bdec47b2a90c43a7c1dce2e43bcbffc32d786",
+          "35d4a08f19e6bd3fc74676c5941ba04e9212c527"
+        ],
+        "author": "Gaurav Pandey",
+        "date": "2026-12-01T01:43:05-08:00",
+        "subject": "Merge pull request #129 from Aesthelity-Team/ingredient-explanations"
+      },
+      {
+        "sha": "69f0d909fc5fb5252207718901439d1ef1fc9360",
+        "parents": [
+          "35d4a08f19e6bd3fc74676c5941ba04e9212c527"
+        ],
+        "author": "Mia Carter",
+        "date": "2026-12-01T13:36:21-08:00",
+        "subject": "Add Settings & Privacy: sign-out save/erase, account copy, current routines, reminders (#45)"
+      },
+      {
+        "sha": "35d4a08f19e6bd3fc74676c5941ba04e9212c527",
+        "parents": [
+          "cb3fe623c3e1a9c786e9c839bd99ba3da665adbb"
+        ],
+        "author": "Mia Carter",
+        "date": "2026-12-01T01:14:14-08:00",
+        "subject": "Finish review leftovers on #129: cache version, providerStatus, rule rename migration"
+      },
       {
         "sha": "1381cb03edcdd8ccc13bcfb303a266c6bb47ad01",
         "parents": [
@@ -3247,42 +3342,6 @@ window.SPRINT_SNAPSHOT = {
         "author": "Gaurav Pandey",
         "date": "2026-10-27T23:59:40-07:00",
         "subject": "Fix catalog add identity, Home routine binding, and safety copy."
-      },
-      {
-        "sha": "37fd5b82380fbb8146381e21ed1ee76d838cc92c",
-        "parents": [
-          "0b58eba6d9e5b4f6a97a3bf07efbcbcf516c51a6"
-        ],
-        "author": "Gaurav Pandey",
-        "date": "2026-10-27T23:59:40-07:00",
-        "subject": "Make email sign-in honest and stop fake social auth success."
-      },
-      {
-        "sha": "0b58eba6d9e5b4f6a97a3bf07efbcbcf516c51a6",
-        "parents": [
-          "9b291dfe0612814992e79fb47517ba25af708e03"
-        ],
-        "author": "Gaurav Pandey",
-        "date": "2026-10-27T23:59:40-07:00",
-        "subject": "Disable Firestore routine/profile sync until isolation is verified."
-      },
-      {
-        "sha": "9b291dfe0612814992e79fb47517ba25af708e03",
-        "parents": [
-          "5479d6ed42c0a9d9b2b6665c17801e553f7427a3"
-        ],
-        "author": "Liza Grande",
-        "date": "2026-10-27T22:03:01-07:00",
-        "subject": "Integrate Firebase Authentication and Firestore Cloud Sync for Routines and Skin Profile"
-      },
-      {
-        "sha": "5479d6ed42c0a9d9b2b6665c17801e553f7427a3",
-        "parents": [
-          "95effa8d212ca52abcb0d66c5ba5619e4d220fd1"
-        ],
-        "author": "Liza Grande",
-        "date": "2026-10-27T21:23:59-07:00",
-        "subject": "Complete User Story PD-01: Product Catalog Selection & Ingredient Guidance"
       }
     ],
     "limit": 140,
