@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-02T13:18:40.911266+00:00",
+  "capturedAt": "2026-12-03T17:34:22.636751+00:00",
   "repo": "Aesthelity-Team/Aesthelity",
   "issues": [
     {
@@ -1182,6 +1182,22 @@
       "updatedAt": "2026-12-01T21:41:15Z",
       "prs": [
         {
+          "number": 134,
+          "title": "PF-03\u2013PF-04: Settings & Privacy controls, local reminders, account backup & data erasure (#45)",
+          "state": "OPEN",
+          "url": "https://github.com/Aesthelity-Team/Aesthelity/pull/134",
+          "review": "REVIEW_REQUIRED",
+          "ci": "failed",
+          "checks": [
+            {
+              "name": "Build and unit test",
+              "result": "CANCELLED"
+            }
+          ],
+          "basis": "GitHub closing reference",
+          "author": "lizagrande"
+        },
+        {
           "number": 131,
           "title": "Add Settings & Privacy: sign-out save/erase, account copy, current routines, reminders (#45)",
           "state": "OPEN",
@@ -1570,6 +1586,46 @@
   "runs": [
     {
       "name": "iOS CI",
+      "branch": "45-settings-and-privacy-liza",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/47038706638",
+      "createdAt": "2026-12-03T04:54:46Z"
+    },
+    {
+      "name": "iOS CI",
+      "branch": "lb01-library-integration",
+      "status": "completed",
+      "conclusion": "failure",
+      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/47004375954",
+      "createdAt": "2026-12-03T00:34:24Z"
+    },
+    {
+      "name": "iOS CI",
+      "branch": "lb01-library-integration",
+      "status": "completed",
+      "conclusion": "failure",
+      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/46991318489",
+      "createdAt": "2026-12-02T23:05:20Z"
+    },
+    {
+      "name": "Backend API checks",
+      "branch": "lb01-library-integration",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/46988332482",
+      "createdAt": "2026-12-02T22:46:33Z"
+    },
+    {
+      "name": "iOS CI",
+      "branch": "lb01-library-integration",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/46988332478",
+      "createdAt": "2026-12-02T22:46:33Z"
+    },
+    {
+      "name": "iOS CI",
       "branch": "settings-and-privacy",
       "status": "completed",
       "conclusion": "failure",
@@ -1591,46 +1647,6 @@
       "conclusion": "cancelled",
       "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/46619299706",
       "createdAt": "2026-12-01T09:43:10Z"
-    },
-    {
-      "name": "DATA-01 dataset checks",
-      "branch": "main",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/46619299664",
-      "createdAt": "2026-12-01T09:43:10Z"
-    },
-    {
-      "name": "Backend API checks",
-      "branch": "ingredient-explanations",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/46614489828",
-      "createdAt": "2026-12-01T09:14:30Z"
-    },
-    {
-      "name": "DATA-01 dataset checks",
-      "branch": "ingredient-explanations",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/46614484542",
-      "createdAt": "2026-12-01T09:14:28Z"
-    },
-    {
-      "name": "iOS CI",
-      "branch": "ingredient-explanations",
-      "status": "completed",
-      "conclusion": "failure",
-      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/46614484529",
-      "createdAt": "2026-12-01T09:14:28Z"
-    },
-    {
-      "name": "Backend API checks",
-      "branch": "ingredient-explanations",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/46560210300",
-      "createdAt": "2026-12-01T02:19:40Z"
     }
   ],
   "graph": {
@@ -1926,9 +1942,9 @@
       },
       {
         "name": "lb01-library-backend",
-        "sha": "79a5c11ebe7d0d8b3f1dbeb6033de6bd7b736263",
+        "sha": "93ca4cb2830aad73253e5cfdbed5507242315180",
         "behind": 0,
-        "ahead": 1,
+        "ahead": 8,
         "kind": "branch",
         "prNumber": null,
         "url": "https://github.com/Aesthelity-Team/Aesthelity/tree/lb01-library-backend"
@@ -2006,6 +2022,15 @@
         "url": "https://github.com/Aesthelity-Team/Aesthelity/pull/131"
       },
       {
+        "name": "PR #134 \u00b7 lizagrande/45-settings-and-privacy-liza",
+        "sha": "437837a03e89144d3cc98d35ab867c58177e5ccd",
+        "behind": 1,
+        "ahead": 23,
+        "kind": "pull-request",
+        "prNumber": 134,
+        "url": "https://github.com/Aesthelity-Team/Aesthelity/pull/134"
+      },
+      {
         "name": "profile-allergens",
         "sha": "3a699c900ab4deeb6b517416ffed73c19781918f",
         "behind": 11,
@@ -2044,6 +2069,278 @@
     ],
     "commits": [
       {
+        "sha": "437837a03e89144d3cc98d35ab867c58177e5ccd",
+        "parents": [
+          "62b9e36886bd445c9e986e03a2796ca6d79458ac"
+        ],
+        "author": "Liza Grande",
+        "date": "2026-12-02T20:50:09-08:00",
+        "subject": "Fix settings quiet hours persistence, protected preference storage, and privacy/UI polish (#45)"
+      },
+      {
+        "sha": "62b9e36886bd445c9e986e03a2796ca6d79458ac",
+        "parents": [
+          "dd5d692c19205a21e09b3e84dc4f34c87d70e39d"
+        ],
+        "author": "Liza Grande",
+        "date": "2026-12-02T20:23:55-08:00",
+        "subject": "Remove the Reactions privacy topic until reactions can be recorded (#45)"
+      },
+      {
+        "sha": "dd5d692c19205a21e09b3e84dc4f34c87d70e39d",
+        "parents": [
+          "2c910ad22563343550cde97d3a7f17abbad33baa"
+        ],
+        "author": "Liza Grande",
+        "date": "2026-12-02T20:21:29-08:00",
+        "subject": "Don't fetch the account copy when this phone already has routines (#45)"
+      },
+      {
+        "sha": "2c910ad22563343550cde97d3a7f17abbad33baa",
+        "parents": [
+          "f8ec96a110fd6c3f6ee23cfd0adf3910e6c58ebf"
+        ],
+        "author": "Liza Grande",
+        "date": "2026-12-02T20:18:51-08:00",
+        "subject": "Add Edit skin profile to Settings (#45)"
+      },
+      {
+        "sha": "f8ec96a110fd6c3f6ee23cfd0adf3910e6c58ebf",
+        "parents": [
+          "d30e281c55d5f3caa88ff5137c209ababfe53323"
+        ],
+        "author": "Liza Grande",
+        "date": "2026-12-02T20:17:22-08:00",
+        "subject": "Let people erase this phone's data without signing out (#45)"
+      },
+      {
+        "sha": "d30e281c55d5f3caa88ff5137c209ababfe53323",
+        "parents": [
+          "bcc8af5f8337361db27e1e9a1c88f18f607b61da"
+        ],
+        "author": "Liza Grande",
+        "date": "2026-12-02T20:15:41-08:00",
+        "subject": "Let people delete a product they added (#45)"
+      },
+      {
+        "sha": "bcc8af5f8337361db27e1e9a1c88f18f607b61da",
+        "parents": [
+          "a94efea9f7a692976488637ba1419ba812ceb1a2"
+        ],
+        "author": "Liza Grande",
+        "date": "2026-12-02T20:12:54-08:00",
+        "subject": "Let people clear their skin profile (#45)"
+      },
+      {
+        "sha": "a94efea9f7a692976488637ba1419ba812ceb1a2",
+        "parents": [
+          "8191f250ec06a6cc41acec1c095e02995e785d4f"
+        ],
+        "author": "Liza Grande",
+        "date": "2026-12-02T20:10:32-08:00",
+        "subject": "Let people delete a routine (#45)"
+      },
+      {
+        "sha": "8191f250ec06a6cc41acec1c095e02995e785d4f",
+        "parents": [
+          "b30c94a20c4e6a9e3f3cd1c0aaccdaab8e783f06"
+        ],
+        "author": "Liza Grande",
+        "date": "2026-12-02T20:04:19-08:00",
+        "subject": "Remove a routine's analysis from the phone when the routine goes (#45)"
+      },
+      {
+        "sha": "b30c94a20c4e6a9e3f3cd1c0aaccdaab8e783f06",
+        "parents": [
+          "7e70018e5f9280b5f4b36b75d87a5884dd0c80cd"
+        ],
+        "author": "Liza Grande",
+        "date": "2026-12-02T20:00:09-08:00",
+        "subject": "Keep analyses on the phone until Save to account (#45)"
+      },
+      {
+        "sha": "7e70018e5f9280b5f4b36b75d87a5884dd0c80cd",
+        "parents": [
+          "33eb360e5a85adfbebcf2e10baa7e48382819c63"
+        ],
+        "author": "Liza Grande",
+        "date": "2026-12-02T19:53:39-08:00",
+        "subject": "Let people delete their account copy from Settings (#45)"
+      },
+      {
+        "sha": "33eb360e5a85adfbebcf2e10baa7e48382819c63",
+        "parents": [
+          "8dfba01603b7f9935ce47e200ccecc113060558e"
+        ],
+        "author": "Liza Grande",
+        "date": "2026-12-02T19:50:04-08:00",
+        "subject": "Move routine reminder tests into their own file (#45)"
+      },
+      {
+        "sha": "8dfba01603b7f9935ce47e200ccecc113060558e",
+        "parents": [
+          "d9c2133d88f643548c420c78ba6d29699e88a302"
+        ],
+        "author": "Liza Grande",
+        "date": "2026-12-02T18:37:46-08:00",
+        "subject": "Let people choose the day and time for monthly routines (#45)"
+      },
+      {
+        "sha": "d9c2133d88f643548c420c78ba6d29699e88a302",
+        "parents": [
+          "7fefe4bd346f0ef804be2088d07fb946c2074289"
+        ],
+        "author": "Liza Grande",
+        "date": "2026-12-02T18:29:56-08:00",
+        "subject": "Let people choose their quiet hours (#45)"
+      },
+      {
+        "sha": "7fefe4bd346f0ef804be2088d07fb946c2074289",
+        "parents": [
+          "f5e0936620c5efb889cffa7c4b2fb7471b8aae4b"
+        ],
+        "author": "Liza Grande",
+        "date": "2026-12-02T18:26:15-08:00",
+        "subject": "Remind for every routine, not just the one on Home (#45)"
+      },
+      {
+        "sha": "f5e0936620c5efb889cffa7c4b2fb7471b8aae4b",
+        "parents": [
+          "3dbcd2ab5ead8c7a9918824a737f9c931f67620f"
+        ],
+        "author": "Liza Grande",
+        "date": "2026-12-02T18:20:47-08:00",
+        "subject": "Schedule routine reminders so the reminder settings take effect (#45)"
+      },
+      {
+        "sha": "3dbcd2ab5ead8c7a9918824a737f9c931f67620f",
+        "parents": [
+          "b9fb3c4734fd425cc47758328add543f84b921ce"
+        ],
+        "author": "Liza Grande",
+        "date": "2026-12-02T18:12:48-08:00",
+        "subject": "Show Weekly Skin Report as Coming soon (#45)"
+      },
+      {
+        "sha": "b9fb3c4734fd425cc47758328add543f84b921ce",
+        "parents": [
+          "0506b6704ec61a4d54d3b6da319de59a735504b2"
+        ],
+        "author": "Liza Grande",
+        "date": "2026-12-02T18:11:11-08:00",
+        "subject": "Make Ingredient Clash Alerts control a pop-up after analysis (#45)"
+      },
+      {
+        "sha": "0506b6704ec61a4d54d3b6da319de59a735504b2",
+        "parents": [
+          "75ef2ef8200e51015438f4394de44f1df73e3dde"
+        ],
+        "author": "Liza Grande",
+        "date": "2026-12-02T18:03:50-08:00",
+        "subject": "Make Delete all scan history actually delete it (#45)"
+      },
+      {
+        "sha": "75ef2ef8200e51015438f4394de44f1df73e3dde",
+        "parents": [
+          "f8ba15b4349844db6bdc6c89f6ff9fb782321e6e"
+        ],
+        "author": "Liza Grande",
+        "date": "2026-12-02T15:02:55-08:00",
+        "subject": "Make choosing the routine Home shows clearer (#45)"
+      },
+      {
+        "sha": "f8ba15b4349844db6bdc6c89f6ff9fb782321e6e",
+        "parents": [
+          "cec3148e24b71286815abe32de9f00e201c2b127"
+        ],
+        "author": "Liza Grande",
+        "date": "2026-12-02T14:48:38-08:00",
+        "subject": "Put all notification settings in one place (#45)"
+      },
+      {
+        "sha": "cec3148e24b71286815abe32de9f00e201c2b127",
+        "parents": [
+          "69f0d909fc5fb5252207718901439d1ef1fc9360"
+        ],
+        "author": "Liza Grande",
+        "date": "2026-12-02T14:48:38-08:00",
+        "subject": "Make the sign-out dialog clearer (#45)"
+      },
+      {
+        "sha": "69f0d909fc5fb5252207718901439d1ef1fc9360",
+        "parents": [
+          "35d4a08f19e6bd3fc74676c5941ba04e9212c527"
+        ],
+        "author": "Mia Carter",
+        "date": "2026-12-01T13:36:21-08:00",
+        "subject": "Add Settings & Privacy: sign-out save/erase, account copy, current routines, reminders (#45)"
+      },
+      {
+        "sha": "93ca4cb2830aad73253e5cfdbed5507242315180",
+        "parents": [
+          "e3f8ec926dad927008aa4f8c90b1bd6c76563ebd",
+          "2ca6e51674399252aa2c6a3ad250da5d5c8c7d00"
+        ],
+        "author": "Belleairr",
+        "date": "2026-12-02T17:08:38-08:00",
+        "subject": "Merge pull request #133 from najihsherif/lb01-library-integration"
+      },
+      {
+        "sha": "2ca6e51674399252aa2c6a3ad250da5d5c8c7d00",
+        "parents": [
+          "67931d178ecc0253d059fd2bff063efca4f39732"
+        ],
+        "author": "Najih Sherif",
+        "date": "2026-12-02T16:34:16-08:00",
+        "subject": "Use AI normalization when editing manual ingredient labels"
+      },
+      {
+        "sha": "67931d178ecc0253d059fd2bff063efca4f39732",
+        "parents": [
+          "8fa2c7d74fec2429e364d754ab85eefbfcef8b44"
+        ],
+        "author": "Najih Sherif",
+        "date": "2026-12-02T15:02:20-08:00",
+        "subject": "Fix library loading and add manual product library, edit, and delete actions"
+      },
+      {
+        "sha": "e3f8ec926dad927008aa4f8c90b1bd6c76563ebd",
+        "parents": [
+          "88fcc448488de3f201f82f2b79e1c86522306b83",
+          "8fa2c7d74fec2429e364d754ab85eefbfcef8b44"
+        ],
+        "author": "Belleairr",
+        "date": "2026-12-02T14:48:01-08:00",
+        "subject": "Merge pull request #132 from najihsherif/lb01-library-integration"
+      },
+      {
+        "sha": "8fa2c7d74fec2429e364d754ab85eefbfcef8b44",
+        "parents": [
+          "5f75b49fa6cc4eceb2458b9e19235b320ba0c14a"
+        ],
+        "author": "Najih Sherif",
+        "date": "2026-12-02T12:51:14-08:00",
+        "subject": "Load backend environment before initializing Firebase credentials"
+      },
+      {
+        "sha": "5f75b49fa6cc4eceb2458b9e19235b320ba0c14a",
+        "parents": [
+          "88fcc448488de3f201f82f2b79e1c86522306b83"
+        ],
+        "author": "Najih Sherif",
+        "date": "2026-12-02T11:26:20-08:00",
+        "subject": "Connect product library screens to authenticated backend"
+      },
+      {
+        "sha": "88fcc448488de3f201f82f2b79e1c86522306b83",
+        "parents": [
+          "79a5c11ebe7d0d8b3f1dbeb6033de6bd7b736263"
+        ],
+        "author": "Belleairr",
+        "date": "2026-12-02T10:36:06-08:00",
+        "subject": "Fix library type validation and enforce 500-item library cap (#41)"
+      },
+      {
         "sha": "79a5c11ebe7d0d8b3f1dbeb6033de6bd7b736263",
         "parents": [
           "80b27a390984d77c629dc9146d2389b11709ef45"
@@ -2061,15 +2358,6 @@
         "author": "Gaurav Pandey",
         "date": "2026-12-01T01:43:05-08:00",
         "subject": "Merge pull request #129 from Aesthelity-Team/ingredient-explanations"
-      },
-      {
-        "sha": "69f0d909fc5fb5252207718901439d1ef1fc9360",
-        "parents": [
-          "35d4a08f19e6bd3fc74676c5941ba04e9212c527"
-        ],
-        "author": "Mia Carter",
-        "date": "2026-12-01T13:36:21-08:00",
-        "subject": "Add Settings & Privacy: sign-out save/erase, account copy, current routines, reminders (#45)"
       },
       {
         "sha": "35d4a08f19e6bd3fc74676c5941ba04e9212c527",
@@ -3070,278 +3358,6 @@
         "author": "Gaurav Pandey",
         "date": "2026-10-28T14:02:03-07:00",
         "subject": "Merge pull request #94 from Aesthelity-Team/23-an03-input-prep"
-      },
-      {
-        "sha": "c6abb828fedc5f133adf9f608a1797c1a8746c51",
-        "parents": [
-          "3ac0a9af8f4ef331c552460c24f83d73eabd94aa"
-        ],
-        "author": "Gaurav Pandey",
-        "date": "2026-10-28T13:43:51-07:00",
-        "subject": "AN-03: Align engine and fixtures with approved AN-02 contract."
-      },
-      {
-        "sha": "3ac0a9af8f4ef331c552460c24f83d73eabd94aa",
-        "parents": [
-          "d239fe316510ae8ce634344a51ae5da6347c3735",
-          "e6a13b2fbfa54911058ae697e029a0da48de04d0"
-        ],
-        "author": "Gaurav Pandey",
-        "date": "2026-10-28T13:21:03-07:00",
-        "subject": "Merge upstream/main into pr94-merge-prep for AN-02 alignment."
-      },
-      {
-        "sha": "d239fe316510ae8ce634344a51ae5da6347c3735",
-        "parents": [
-          "21a6f5b390da9e06cf3b691b0f71d7bdfcdbeba0"
-        ],
-        "author": "Mia Carter",
-        "date": "2026-10-28T11:57:42-07:00",
-        "subject": "Fix DATA-01 validator path after catalog move"
-      },
-      {
-        "sha": "21a6f5b390da9e06cf3b691b0f71d7bdfcdbeba0",
-        "parents": [
-          "eb32d0b96287ac739856974bd889bd3317f07382"
-        ],
-        "author": "Mia Carter",
-        "date": "2026-10-28T11:41:20-07:00",
-        "subject": "AN-03: connect live analysis UI to backend API"
-      },
-      {
-        "sha": "eb32d0b96287ac739856974bd889bd3317f07382",
-        "parents": [
-          "e48a0d7d9712a5b638e7a0f281686d4661a9d10c",
-          "b5b14213e6d4190a2d369da7fa6d9125b4f92bb8"
-        ],
-        "author": "Mia Carter",
-        "date": "2026-10-28T10:54:48-07:00",
-        "subject": "Merge remote-tracking branch 'origin/main' into 23-an03-input-prep # Please enter a commit message to explain why this merge is necessary, # especially if it merges an updated upstream into a topic branch. # # Lines starting with '#' will be ignored, and an empty message aborts # the commit."
-      },
-      {
-        "sha": "e48a0d7d9712a5b638e7a0f281686d4661a9d10c",
-        "parents": [
-          "2ec13553c74693002d333c9185930dc1636f4788"
-        ],
-        "author": "Mia Carter",
-        "date": "2026-10-27T22:32:22-07:00",
-        "subject": "AN-03- implemented routine analysis engine based on approved rules from AN-02"
-      },
-      {
-        "sha": "2ec13553c74693002d333c9185930dc1636f4788",
-        "parents": [
-          "1984aa28faeb27b636bd88c78a7347478bc8f15c"
-        ],
-        "author": "Mia Carter",
-        "date": "2026-10-25T15:52:19-07:00",
-        "subject": "Analysis Engine draft - this prepares input for analysis"
-      },
-      {
-        "sha": "89c032ef9737225aad1864c4f1c5dc652ba81409",
-        "parents": [
-          "e6a13b2fbfa54911058ae697e029a0da48de04d0",
-          "5db969b157c82132a5e059a84f0ae35e7907a5c2"
-        ],
-        "author": "Gaurav Pandey",
-        "date": "2026-10-28T13:53:04-07:00",
-        "subject": "Merge pull request #90 from najihsherif/fresh-start-2026-10-19"
-      },
-      {
-        "sha": "5db969b157c82132a5e059a84f0ae35e7907a5c2",
-        "parents": [
-          "9ddc53ecbed58b31c8dbb9f3a6c6a509b8e8b798",
-          "e6a13b2fbfa54911058ae697e029a0da48de04d0"
-        ],
-        "author": "Najih Sherif",
-        "date": "2026-10-28T13:47:11-07:00",
-        "subject": "Merge upstream/main into PD-02 and preserve manual product integration"
-      },
-      {
-        "sha": "e6a13b2fbfa54911058ae697e029a0da48de04d0",
-        "parents": [
-          "e503da2e63573eb0417924c61715d9d53cdc136f",
-          "1141c9c5c22722de6c58393544e3cb6fa8629589"
-        ],
-        "author": "Gaurav Pandey",
-        "date": "2026-10-28T13:13:03-07:00",
-        "subject": "Merge pull request #87 from NerdNek/an-02-review-only"
-      },
-      {
-        "sha": "1141c9c5c22722de6c58393544e3cb6fa8629589",
-        "parents": [
-          "5697829bd55f375695ed1b541523119b5dbb2640"
-        ],
-        "author": "Gaurav Pandey",
-        "date": "2026-10-28T12:54:07-07:00",
-        "subject": "AN-02: Fix DATA-01 catalog path and retarget fixtures to v3."
-      },
-      {
-        "sha": "5697829bd55f375695ed1b541523119b5dbb2640",
-        "parents": [
-          "39b25c2990bbf1c6271c5ce9c749e33985caa58f",
-          "06e37fcf2ec8b0c69ee37b3d8cc5d5c4b6610fb9"
-        ],
-        "author": "Gaurav Pandey",
-        "date": "2026-10-28T12:53:41-07:00",
-        "subject": "Merge branch 'main' into an-02-review-only"
-      },
-      {
-        "sha": "39b25c2990bbf1c6271c5ce9c749e33985caa58f",
-        "parents": [
-          "2dbef55820ca3dbbe1ed77213791e8b3391db9c9"
-        ],
-        "author": "Gaurav Pandey",
-        "date": "2026-10-28T12:41:14-07:00",
-        "subject": "Align AN-02 empty result wording with review"
-      },
-      {
-        "sha": "2dbef55820ca3dbbe1ed77213791e8b3391db9c9",
-        "parents": [
-          "17aada3ec7f501e4ef4ab05a3bcfb1e38701d73c"
-        ],
-        "author": "Gaurav Pandey",
-        "date": "2026-10-26T17:48:29-07:00",
-        "subject": "AN-02: Narrow tretinoin conflict and separate engine acceptance."
-      },
-      {
-        "sha": "17aada3ec7f501e4ef4ab05a3bcfb1e38701d73c",
-        "parents": [
-          "e067871d07b16ac88567e1a7dbb345ebe23ad0e6"
-        ],
-        "author": "Gaurav Pandey",
-        "date": "2026-10-25T23:47:49-07:00",
-        "subject": "AN-02: Label the version 3 catalog as the PD-03 snapshot."
-      },
-      {
-        "sha": "e067871d07b16ac88567e1a7dbb345ebe23ad0e6",
-        "parents": [
-          "1984aa28faeb27b636bd88c78a7347478bc8f15c"
-        ],
-        "author": "Gaurav Pandey",
-        "date": "2026-10-25T23:41:35-07:00",
-        "subject": "AN-02: Propose analysis rules and result contract"
-      },
-      {
-        "sha": "e503da2e63573eb0417924c61715d9d53cdc136f",
-        "parents": [
-          "06e37fcf2ec8b0c69ee37b3d8cc5d5c4b6610fb9",
-          "4c1871455e36708d12ff222dbded998d200a0856"
-        ],
-        "author": "Gaurav Pandey",
-        "date": "2026-10-28T12:57:51-07:00",
-        "subject": "Merge pull request #93 from Aesthelity-Team/an-02-approved-rules"
-      },
-      {
-        "sha": "4c1871455e36708d12ff222dbded998d200a0856",
-        "parents": [
-          "fee57c7c3edc4825facfb840afc2bf8c614f24b4"
-        ],
-        "author": "Mia Carter",
-        "date": "2026-10-27T22:25:55-07:00",
-        "subject": "AN-02 proposal- recorded team approved rule review"
-      },
-      {
-        "sha": "06e37fcf2ec8b0c69ee37b3d8cc5d5c4b6610fb9",
-        "parents": [
-          "b5b14213e6d4190a2d369da7fa6d9125b4f92bb8",
-          "6765dd4b0358c603bb20d6a3e8ac94c99532b4c5"
-        ],
-        "author": "Gaurav Pandey",
-        "date": "2026-10-28T12:30:06-07:00",
-        "subject": "Merge pull request #95 from Aesthelity-Team/pl-04-api-data-contract"
-      },
-      {
-        "sha": "6765dd4b0358c603bb20d6a3e8ac94c99532b4c5",
-        "parents": [
-          "fee57c7c3edc4825facfb840afc2bf8c614f24b4"
-        ],
-        "author": "Mia Carter",
-        "date": "2026-10-28T00:46:31-07:00",
-        "subject": "docs PL-04: draft API and data contract"
-      },
-      {
-        "sha": "b5b14213e6d4190a2d369da7fa6d9125b4f92bb8",
-        "parents": [
-          "a6539e0c80fbe8d8e6a3cd6eaa60c5594e6c522e",
-          "3818ddd2c06640a85b3a2c76893894593e34dab5"
-        ],
-        "author": "Gaurav Pandey",
-        "date": "2026-10-28T10:36:33-07:00",
-        "subject": "Merge pull request #91 from lizagrande/sprint-2"
-      },
-      {
-        "sha": "3818ddd2c06640a85b3a2c76893894593e34dab5",
-        "parents": [
-          "f47ed2189c2763598a8a8a39908b9fce2af6a9aa",
-          "a6539e0c80fbe8d8e6a3cd6eaa60c5594e6c522e"
-        ],
-        "author": "Gaurav Pandey",
-        "date": "2026-10-28T10:12:54-07:00",
-        "subject": "Merge main into sprint 2 and preserve catalog status conformance"
-      },
-      {
-        "sha": "a6539e0c80fbe8d8e6a3cd6eaa60c5594e6c522e",
-        "parents": [
-          "fee57c7c3edc4825facfb840afc2bf8c614f24b4",
-          "76862b3cd99d7dab95dd4b92cddb07d5bc8d77d4"
-        ],
-        "author": "Mia Carter",
-        "date": "2026-10-28T09:44:42-07:00",
-        "subject": "Merge pull request #83 from NerdNek/codex/19-ingredient-alias-mapping"
-      },
-      {
-        "sha": "76862b3cd99d7dab95dd4b92cddb07d5bc8d77d4",
-        "parents": [
-          "2754b8fef7fb1b61a32d9c597dae40e320025a43"
-        ],
-        "author": "Gaurav Pandey",
-        "date": "2026-10-21T12:42:52-07:00",
-        "subject": "PD-03: Keep unresolved products out of analysis until IDs and catalog provenance check out."
-      },
-      {
-        "sha": "2754b8fef7fb1b61a32d9c597dae40e320025a43",
-        "parents": [
-          "1560884945c05740d688a406cf1a9e194cb65bc9"
-        ],
-        "author": "Gaurav Pandey",
-        "date": "2026-10-20T16:18:26-07:00",
-        "subject": "PD-03: Publish a stable ingredient mapping record for catalog and analysis handoff."
-      },
-      {
-        "sha": "1560884945c05740d688a406cf1a9e194cb65bc9",
-        "parents": [
-          "1984aa28faeb27b636bd88c78a7347478bc8f15c"
-        ],
-        "author": "Gaurav Pandey",
-        "date": "2026-10-18T17:31:27-07:00",
-        "subject": "PD-03: Improve ingredient coverage and reject conflicting aliases"
-      },
-      {
-        "sha": "f47ed2189c2763598a8a8a39908b9fce2af6a9aa",
-        "parents": [
-          "03bb4bfb3d871852da1ec08ff21bb46d4f4056e9"
-        ],
-        "author": "Gaurav Pandey",
-        "date": "2026-10-28T10:09:34-07:00",
-        "subject": "Preserve unreadable routine data during saves"
-      },
-      {
-        "sha": "03bb4bfb3d871852da1ec08ff21bb46d4f4056e9",
-        "parents": [
-          "2ddc448d3c583d72dc72e46e12ecce88f361ff32"
-        ],
-        "author": "Gaurav Pandey",
-        "date": "2026-10-28T00:55:31-07:00",
-        "subject": "Fix Home edit/create flow, hide mock score, preserve sign-in retry input."
-      },
-      {
-        "sha": "2ddc448d3c583d72dc72e46e12ecce88f361ff32",
-        "parents": [
-          "37fd5b82380fbb8146381e21ed1ee76d838cc92c"
-        ],
-        "author": "Gaurav Pandey",
-        "date": "2026-10-27T23:59:40-07:00",
-        "subject": "Fix catalog add identity, Home routine binding, and safety copy."
       }
     ],
     "limit": 140,
