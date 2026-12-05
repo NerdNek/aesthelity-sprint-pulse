@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-04T22:49:01.618624+00:00",
+  "capturedAt": "2026-12-05T09:53:03.906344+00:00",
   "repo": "Aesthelity-Team/Aesthelity",
   "issues": [
     {
@@ -1585,6 +1585,54 @@
   ],
   "runs": [
     {
+      "name": "iOS CI",
+      "branch": "43-journal-mia",
+      "status": "completed",
+      "conclusion": "failure",
+      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/47471440265",
+      "createdAt": "2026-12-05T03:07:12Z"
+    },
+    {
+      "name": "DATA-01 dataset checks",
+      "branch": "43-journal-mia",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/47471440232",
+      "createdAt": "2026-12-05T03:07:12Z"
+    },
+    {
+      "name": "Backend API checks",
+      "branch": "43-journal-mia",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/47471440195",
+      "createdAt": "2026-12-05T03:07:12Z"
+    },
+    {
+      "name": "DATA-01 dataset checks",
+      "branch": "43-journal-mia",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/47460539831",
+      "createdAt": "2026-12-05T01:19:10Z"
+    },
+    {
+      "name": "iOS CI",
+      "branch": "43-journal-mia",
+      "status": "completed",
+      "conclusion": "failure",
+      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/47460539650",
+      "createdAt": "2026-12-05T01:19:10Z"
+    },
+    {
+      "name": "Backend API checks",
+      "branch": "43-journal-mia",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/47460539612",
+      "createdAt": "2026-12-05T01:19:10Z"
+    },
+    {
       "name": "DATA-01 dataset checks",
       "branch": "main",
       "status": "completed",
@@ -1599,54 +1647,6 @@
       "conclusion": "success",
       "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/47316968557",
       "createdAt": "2026-12-04T10:33:02Z"
-    },
-    {
-      "name": "iOS CI",
-      "branch": "main",
-      "status": "completed",
-      "conclusion": "failure",
-      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/47316968413",
-      "createdAt": "2026-12-04T10:33:02Z"
-    },
-    {
-      "name": "DATA-01 dataset checks",
-      "branch": "lb01-library-backend",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/47316625080",
-      "createdAt": "2026-12-04T10:30:51Z"
-    },
-    {
-      "name": "iOS CI",
-      "branch": "lb01-library-backend",
-      "status": "completed",
-      "conclusion": "cancelled",
-      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/47316625022",
-      "createdAt": "2026-12-04T10:30:51Z"
-    },
-    {
-      "name": "Backend API checks",
-      "branch": "lb01-library-backend",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/47316625011",
-      "createdAt": "2026-12-04T10:30:51Z"
-    },
-    {
-      "name": "DATA-01 dataset checks",
-      "branch": "43-journal-mia",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/47282462573",
-      "createdAt": "2026-12-04T06:35:08Z"
-    },
-    {
-      "name": "Backend API checks",
-      "branch": "43-journal-mia",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/47282462564",
-      "createdAt": "2026-12-04T06:35:08Z"
     }
   ],
   "graph": {
@@ -1798,9 +1798,9 @@
       },
       {
         "name": "43-journal-mia",
-        "sha": "c1b78767811861deb8f7ec8e269b3bed0d298da0",
-        "behind": 10,
-        "ahead": 1,
+        "sha": "62b73a3e0ddd1881ff17fdf398956caa29116d12",
+        "behind": 0,
+        "ahead": 4,
         "kind": "branch",
         "prNumber": null,
         "url": "https://github.com/Aesthelity-Team/Aesthelity/tree/43-journal-mia"
@@ -2041,9 +2041,9 @@
       },
       {
         "name": "PR #136 \u00b7 Aesthelity-Team/43-journal-mia",
-        "sha": "c1b78767811861deb8f7ec8e269b3bed0d298da0",
-        "behind": 10,
-        "ahead": 1,
+        "sha": "62b73a3e0ddd1881ff17fdf398956caa29116d12",
+        "behind": 0,
+        "ahead": 4,
         "kind": "pull-request",
         "prNumber": 136,
         "url": "https://github.com/Aesthelity-Team/Aesthelity/pull/136"
@@ -2086,6 +2086,43 @@
       }
     ],
     "commits": [
+      {
+        "sha": "62b73a3e0ddd1881ff17fdf398956caa29116d12",
+        "parents": [
+          "9ca6c444ba2a47de9c07222d75df4a7c27cd3e1a"
+        ],
+        "author": "Liza Grande",
+        "date": "2026-12-04T19:06:29-08:00",
+        "subject": "Fix journal validation, account revert atomicity, and calendar bounds"
+      },
+      {
+        "sha": "9ca6c444ba2a47de9c07222d75df4a7c27cd3e1a",
+        "parents": [
+          "2a56e7b05dcca811fad07eb686dde90283adbd30"
+        ],
+        "author": "Gaurav Pandey",
+        "date": "2026-12-04T17:16:49-08:00",
+        "subject": "Clarify journal backup and privacy behavior"
+      },
+      {
+        "sha": "2a56e7b05dcca811fad07eb686dde90283adbd30",
+        "parents": [
+          "c1b78767811861deb8f7ec8e269b3bed0d298da0",
+          "57d14c065228f8aa665aa8d29675e841673da0a9"
+        ],
+        "author": "Local verification",
+        "date": "2026-12-04T15:06:12-08:00",
+        "subject": "Merge main into journal integration"
+      },
+      {
+        "sha": "c1b78767811861deb8f7ec8e269b3bed0d298da0",
+        "parents": [
+          "3b5dd78c6080fe1a1ed71916aff417deff9b759b"
+        ],
+        "author": "Mia Carter",
+        "date": "2026-12-03T22:31:26-08:00",
+        "subject": "Add skin journal: record, browse, edit, delete, and save to account (#43)"
+      },
       {
         "sha": "90a58e80f2b1b988b80da4c267bcda35cb34b104",
         "parents": [
@@ -2242,15 +2279,6 @@
         "author": "Belleairr",
         "date": "2026-12-03T21:38:46-08:00",
         "subject": "Implement camera capture and on-device Vision OCR (#42)"
-      },
-      {
-        "sha": "c1b78767811861deb8f7ec8e269b3bed0d298da0",
-        "parents": [
-          "3b5dd78c6080fe1a1ed71916aff417deff9b759b"
-        ],
-        "author": "Mia Carter",
-        "date": "2026-12-03T22:31:26-08:00",
-        "subject": "Add skin journal: record, browse, edit, delete, and save to account (#43)"
       },
       {
         "sha": "3b5dd78c6080fe1a1ed71916aff417deff9b759b",
@@ -3348,33 +3376,6 @@
         "author": "Mia Carter",
         "date": "2026-11-13T15:49:08-08:00",
         "subject": "Add Firebase auth to analysis requests"
-      },
-      {
-        "sha": "c604c99fffab2663bec74c9c060728513e198d46",
-        "parents": [
-          "f1e5624294985998252a20e2ab787610999236a6"
-        ],
-        "author": "Belleairr",
-        "date": "2026-11-09T14:59:29-08:00",
-        "subject": "Initial Work on Issue 98"
-      },
-      {
-        "sha": "0f76d89789def307fd52b44f9d36f19566451841",
-        "parents": [
-          "1612c8a7349d7907620ce23ec342d9c30104534b"
-        ],
-        "author": "Mia Carter",
-        "date": "2026-11-15T19:51:28-08:00",
-        "subject": "Restore auth fallback and address review feedback"
-      },
-      {
-        "sha": "1612c8a7349d7907620ce23ec342d9c30104534b",
-        "parents": [
-          "84f53e96477afb6d70254ec4b68faa060c6a470f"
-        ],
-        "author": "Mia Carter",
-        "date": "2026-11-13T20:30:35-08:00",
-        "subject": "Add Google sign-in and password reset"
       }
     ],
     "limit": 140,
