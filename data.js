@@ -1,5 +1,5 @@
 window.SPRINT_SNAPSHOT = {
-  "capturedAt": "2026-12-06T22:29:52.178533+00:00",
+  "capturedAt": "2026-12-07T10:35:34.210519+00:00",
   "repo": "Aesthelity-Team/Aesthelity",
   "issues": [
     {
@@ -1097,7 +1097,7 @@ window.SPRINT_SNAPSHOT = {
       "title": "LB-01\u2013LB-04: Library save, search, details, and updates",
       "code": "LB-01",
       "sprint": "later-queue",
-      "state": "OPEN",
+      "state": "CLOSED",
       "url": "https://github.com/Aesthelity-Team/Aesthelity/issues/41",
       "owners": [
         "Belleairr",
@@ -1105,8 +1105,8 @@ window.SPRINT_SNAPSHOT = {
       ],
       "points": 3,
       "proposed": false,
-      "closedAt": null,
-      "updatedAt": "2026-12-01T10:01:48Z",
+      "closedAt": "2026-12-07T04:09:59Z",
+      "updatedAt": "2026-12-07T04:09:59Z",
       "prs": [],
       "module": "LB"
     },
@@ -1134,7 +1134,7 @@ window.SPRINT_SNAPSHOT = {
       "title": "JR-01\u2013JR-03: Journal observations, browsing, and editing",
       "code": "JR-01",
       "sprint": "later-queue",
-      "state": "OPEN",
+      "state": "CLOSED",
       "url": "https://github.com/Aesthelity-Team/Aesthelity/issues/43",
       "owners": [
         "lizagrande",
@@ -1142,8 +1142,8 @@ window.SPRINT_SNAPSHOT = {
       ],
       "points": 9,
       "proposed": false,
-      "closedAt": null,
-      "updatedAt": "2026-12-01T10:03:06Z",
+      "closedAt": "2026-12-07T04:32:33Z",
+      "updatedAt": "2026-12-07T04:32:33Z",
       "prs": [],
       "module": "JR"
     },
@@ -1156,6 +1156,7 @@ window.SPRINT_SNAPSHOT = {
       "url": "https://github.com/Aesthelity-Team/Aesthelity/issues/44",
       "owners": [
         "lizagrande",
+        "NerdNek",
         "najihsherif"
       ],
       "points": 5,
@@ -1585,6 +1586,22 @@ window.SPRINT_SNAPSHOT = {
   ],
   "runs": [
     {
+      "name": "iOS CI",
+      "branch": "docs/46-handoff",
+      "status": "completed",
+      "conclusion": "failure",
+      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/47737756816",
+      "createdAt": "2026-12-07T02:45:36Z"
+    },
+    {
+      "name": "iOS CI",
+      "branch": "docs/46-handoff",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/47735776308",
+      "createdAt": "2026-12-07T02:27:55Z"
+    },
+    {
       "name": "DATA-01 dataset checks",
       "branch": "main",
       "status": "completed",
@@ -1631,22 +1648,6 @@ window.SPRINT_SNAPSHOT = {
       "conclusion": "success",
       "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/47471440195",
       "createdAt": "2026-12-05T03:07:12Z"
-    },
-    {
-      "name": "DATA-01 dataset checks",
-      "branch": "43-journal-mia",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/47460539831",
-      "createdAt": "2026-12-05T01:19:10Z"
-    },
-    {
-      "name": "iOS CI",
-      "branch": "43-journal-mia",
-      "status": "completed",
-      "conclusion": "failure",
-      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/47460539650",
-      "createdAt": "2026-12-05T01:19:10Z"
     }
   ],
   "graph": {
@@ -1941,6 +1942,15 @@ window.SPRINT_SNAPSHOT = {
         "url": "https://github.com/Aesthelity-Team/Aesthelity/tree/codex/simplify-ios-ci"
       },
       {
+        "name": "docs/46-handoff",
+        "sha": "516cdb3e952c3012cbdf6e58e43e54d677aed497",
+        "behind": 0,
+        "ahead": 2,
+        "kind": "branch",
+        "prNumber": null,
+        "url": "https://github.com/Aesthelity-Team/Aesthelity/tree/docs/46-handoff"
+      },
+      {
         "name": "docs/update-sprint-table",
         "sha": "07c24557ce36b22baacb9b24d631cd6329f59c91",
         "behind": 239,
@@ -1951,9 +1961,9 @@ window.SPRINT_SNAPSHOT = {
       },
       {
         "name": "ex01-explore",
-        "sha": "90a58e80f2b1b988b80da4c267bcda35cb34b104",
-        "behind": 5,
-        "ahead": 3,
+        "sha": "98f90e3dc9cb6e6cfe9303155a4509ddd0ac5ef8",
+        "behind": 0,
+        "ahead": 8,
         "kind": "branch",
         "prNumber": null,
         "url": "https://github.com/Aesthelity-Team/Aesthelity/tree/ex01-explore"
@@ -2040,6 +2050,15 @@ window.SPRINT_SNAPSHOT = {
         "url": "https://github.com/Aesthelity-Team/Aesthelity/tree/pl-04-api-data-contract"
       },
       {
+        "name": "PR #137 \u00b7 Aesthelity-Team/docs/46-handoff",
+        "sha": "516cdb3e952c3012cbdf6e58e43e54d677aed497",
+        "behind": 0,
+        "ahead": 2,
+        "kind": "pull-request",
+        "prNumber": 137,
+        "url": "https://github.com/Aesthelity-Team/Aesthelity/pull/137"
+      },
+      {
         "name": "profile-allergens",
         "sha": "3a699c900ab4deeb6b517416ffed73c19781918f",
         "behind": 50,
@@ -2078,6 +2097,97 @@ window.SPRINT_SNAPSHOT = {
     ],
     "commits": [
       {
+        "sha": "98f90e3dc9cb6e6cfe9303155a4509ddd0ac5ef8",
+        "parents": [
+          "61dd0f9721b01674e400458b154d0424ce109e56"
+        ],
+        "author": "Najih Sherif",
+        "date": "2026-12-07T02:06:15-08:00",
+        "subject": "test(explore): verify combined catalog search and exact product navigation (#44)"
+      },
+      {
+        "sha": "61dd0f9721b01674e400458b154d0424ce109e56",
+        "parents": [
+          "71664577b743d51114a1e6629421890657fde6fe"
+        ],
+        "author": "Najih Sherif",
+        "date": "2026-12-07T02:05:08-08:00",
+        "subject": "feat(explore): search shared catalog products alongside AAD guides (#44)"
+      },
+      {
+        "sha": "71664577b743d51114a1e6629421890657fde6fe",
+        "parents": [
+          "005ba412c74328d397d3dbe40be0518f8362f78b"
+        ],
+        "author": "Najih Sherif",
+        "date": "2026-12-07T00:56:30-08:00",
+        "subject": "feat(explore): show AAD Read more cards and open original articles in Safari (#44)"
+      },
+      {
+        "sha": "005ba412c74328d397d3dbe40be0518f8362f78b",
+        "parents": [
+          "f63773881c02cf4b370c3c1c1119e80cdac037f6"
+        ],
+        "author": "Najih Sherif",
+        "date": "2026-12-07T00:16:30-08:00",
+        "subject": "feat(explore): import and cache AAD article titles directly on iPhone (#44)"
+      },
+      {
+        "sha": "f63773881c02cf4b370c3c1c1119e80cdac037f6",
+        "parents": [
+          "90a58e80f2b1b988b80da4c267bcda35cb34b104",
+          "c05c5496028a6abd7412a97d519ca7293f000cc4"
+        ],
+        "author": "Najih Sherif",
+        "date": "2026-12-06T20:42:25-08:00",
+        "subject": "Merge main into ex01-explore with journal integration and privacy fixes"
+      },
+      {
+        "sha": "90a58e80f2b1b988b80da4c267bcda35cb34b104",
+        "parents": [
+          "82c7a1363b0b2d1fb6bfa08bd22818b2bb33213a"
+        ],
+        "author": "Najih Sherif",
+        "date": "2026-12-04T03:07:37-08:00",
+        "subject": "test(explore): verify search-to-product journeys and document team content decisions (#44)"
+      },
+      {
+        "sha": "82c7a1363b0b2d1fb6bfa08bd22818b2bb33213a",
+        "parents": [
+          "62cd3e41f8d191b4540c1900fa3fc03ec226a9da"
+        ],
+        "author": "Najih Sherif",
+        "date": "2026-12-04T02:50:01-08:00",
+        "subject": "fix(explore): open complete guides and resolve related products by stable ID (#44)"
+      },
+      {
+        "sha": "62cd3e41f8d191b4540c1900fa3fc03ec226a9da",
+        "parents": [
+          "57d14c065228f8aa665aa8d29675e841673da0a9"
+        ],
+        "author": "Najih Sherif",
+        "date": "2026-12-04T02:47:15-08:00",
+        "subject": "feat(explore): load stable bundled guides and test offline search (#44)"
+      },
+      {
+        "sha": "516cdb3e952c3012cbdf6e58e43e54d677aed497",
+        "parents": [
+          "20b0f9646fbdb3bc56d254e1db25f4b19747dc22"
+        ],
+        "author": "Gaurav Pandey",
+        "date": "2026-12-06T18:45:28-08:00",
+        "subject": "docs: add screen-by-screen QA matrix and simulator captures"
+      },
+      {
+        "sha": "20b0f9646fbdb3bc56d254e1db25f4b19747dc22",
+        "parents": [
+          "c05c5496028a6abd7412a97d519ca7293f000cc4"
+        ],
+        "author": "Gaurav Pandey",
+        "date": "2026-12-06T18:27:25-08:00",
+        "subject": "docs: add Aesthelity handoff and simulator evidence"
+      },
+      {
         "sha": "c05c5496028a6abd7412a97d519ca7293f000cc4",
         "parents": [
           "57d14c065228f8aa665aa8d29675e841673da0a9",
@@ -2114,42 +2224,6 @@ window.SPRINT_SNAPSHOT = {
         "author": "Local verification",
         "date": "2026-12-04T15:06:12-08:00",
         "subject": "Merge main into journal integration"
-      },
-      {
-        "sha": "c1b78767811861deb8f7ec8e269b3bed0d298da0",
-        "parents": [
-          "3b5dd78c6080fe1a1ed71916aff417deff9b759b"
-        ],
-        "author": "Mia Carter",
-        "date": "2026-12-03T22:31:26-08:00",
-        "subject": "Add skin journal: record, browse, edit, delete, and save to account (#43)"
-      },
-      {
-        "sha": "90a58e80f2b1b988b80da4c267bcda35cb34b104",
-        "parents": [
-          "82c7a1363b0b2d1fb6bfa08bd22818b2bb33213a"
-        ],
-        "author": "Najih Sherif",
-        "date": "2026-12-04T03:07:37-08:00",
-        "subject": "test(explore): verify search-to-product journeys and document team content decisions (#44)"
-      },
-      {
-        "sha": "82c7a1363b0b2d1fb6bfa08bd22818b2bb33213a",
-        "parents": [
-          "62cd3e41f8d191b4540c1900fa3fc03ec226a9da"
-        ],
-        "author": "Najih Sherif",
-        "date": "2026-12-04T02:50:01-08:00",
-        "subject": "fix(explore): open complete guides and resolve related products by stable ID (#44)"
-      },
-      {
-        "sha": "62cd3e41f8d191b4540c1900fa3fc03ec226a9da",
-        "parents": [
-          "57d14c065228f8aa665aa8d29675e841673da0a9"
-        ],
-        "author": "Najih Sherif",
-        "date": "2026-12-04T02:47:15-08:00",
-        "subject": "feat(explore): load stable bundled guides and test offline search (#44)"
       },
       {
         "sha": "57d14c065228f8aa665aa8d29675e841673da0a9",
@@ -2244,6 +2318,15 @@ window.SPRINT_SNAPSHOT = {
         "author": "Belleairr",
         "date": "2026-12-02T01:00:35-08:00",
         "subject": "Add LB-01 user product library backend endpoints and tests (#41)"
+      },
+      {
+        "sha": "c1b78767811861deb8f7ec8e269b3bed0d298da0",
+        "parents": [
+          "3b5dd78c6080fe1a1ed71916aff417deff9b759b"
+        ],
+        "author": "Mia Carter",
+        "date": "2026-12-03T22:31:26-08:00",
+        "subject": "Add skin journal: record, browse, edit, delete, and save to account (#43)"
       },
       {
         "sha": "d0d2236b6401b9130da4555989b45d427cd90fb3",
@@ -3300,74 +3383,6 @@ window.SPRINT_SNAPSHOT = {
         "author": "Gaurav Pandey",
         "date": "2026-11-15T21:02:55-08:00",
         "subject": "PD-03 follow-up (#98): import full EU CosIng ingredient catalog"
-      },
-      {
-        "sha": "4f92b601c6555e5cc92fd3067fcf354f41b603bc",
-        "parents": [
-          "c604c99fffab2663bec74c9c060728513e198d46",
-          "066ae69dc305e86259f97c7778808995eb8cec07"
-        ],
-        "author": "Gaurav Pandey",
-        "date": "2026-11-15T20:32:23-08:00",
-        "subject": "PD-03 follow-up (#98): Firestore-backed ingredient alias mappings"
-      },
-      {
-        "sha": "066ae69dc305e86259f97c7778808995eb8cec07",
-        "parents": [
-          "008c17842614b1d60fad36cf6681070044560676",
-          "4bcb13b55b010a82da01f37c7340be3b6d60345b"
-        ],
-        "author": "Mia Carter",
-        "date": "2026-11-15T17:54:36-08:00",
-        "subject": "Merge pull request #108 from Aesthelity-Team/28-backend-data-isolation"
-      },
-      {
-        "sha": "4bcb13b55b010a82da01f37c7340be3b6d60345b",
-        "parents": [
-          "2f8aa14ee84ec5625372173e7ea9ced9517da978",
-          "008c17842614b1d60fad36cf6681070044560676"
-        ],
-        "author": "Belleairr",
-        "date": "2026-11-15T16:13:30-08:00",
-        "subject": "Merge remote-tracking branch 'origin/main' into 28-backend-data-isolation Implement backend data isolation (#28)# the commit."
-      },
-      {
-        "sha": "008c17842614b1d60fad36cf6681070044560676",
-        "parents": [
-          "baa827231d0b2e59f379ea81333e621f1a2b959f",
-          "644ce6b16c6a0a0e62f58c5e9575dceda13db1f0"
-        ],
-        "author": "Belleairr",
-        "date": "2026-11-15T16:06:04-08:00",
-        "subject": "Merge pull request #107 from Aesthelity-Team/103-be01-backend-auth"
-      },
-      {
-        "sha": "baa827231d0b2e59f379ea81333e621f1a2b959f",
-        "parents": [
-          "f1e5624294985998252a20e2ab787610999236a6",
-          "4ac6c4d9ee72ff63f0caeb863e838820a6b8253f"
-        ],
-        "author": "Mia Carter",
-        "date": "2026-11-15T15:11:45-08:00",
-        "subject": "Merge pull request #103 from lizagrande/liza/27-be-01-user-authentication"
-      },
-      {
-        "sha": "4ac6c4d9ee72ff63f0caeb863e838820a6b8253f",
-        "parents": [
-          "84f53e96477afb6d70254ec4b68faa060c6a470f"
-        ],
-        "author": "Mia Carter",
-        "date": "2026-11-14T23:43:30-08:00",
-        "subject": "Add Google sign-in and password reset"
-      },
-      {
-        "sha": "2f8aa14ee84ec5625372173e7ea9ced9517da978",
-        "parents": [
-          "644ce6b16c6a0a0e62f58c5e9575dceda13db1f0"
-        ],
-        "author": "Belleairr",
-        "date": "2026-11-15T14:33:07-08:00",
-        "subject": "Implement user data isolation for issue #28"
       }
     ],
     "limit": 140,
