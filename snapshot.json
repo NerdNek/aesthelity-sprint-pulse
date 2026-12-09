@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-08T04:40:38.912648+00:00",
+  "capturedAt": "2026-12-09T01:29:11.113833+00:00",
   "repo": "Aesthelity-Team/Aesthelity",
   "issues": [
     {
@@ -1587,6 +1587,30 @@
   "runs": [
     {
       "name": "iOS CI",
+      "branch": "docs/46-handoff",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/48156538256",
+      "createdAt": "2026-12-08T20:40:57Z"
+    },
+    {
+      "name": "iOS CI",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/48141190959",
+      "createdAt": "2026-12-08T19:22:00Z"
+    },
+    {
+      "name": "iOS CI",
+      "branch": "42-scanner-reland",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/48129805100",
+      "createdAt": "2026-12-08T18:24:26Z"
+    },
+    {
+      "name": "iOS CI",
       "branch": "main",
       "status": "completed",
       "conclusion": "cancelled",
@@ -1624,30 +1648,6 @@
       "conclusion": "cancelled",
       "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/47934089388",
       "createdAt": "2026-12-07T22:26:31Z"
-    },
-    {
-      "name": "iOS CI",
-      "branch": "42-scanner-mia",
-      "status": "completed",
-      "conclusion": "cancelled",
-      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/47931359468",
-      "createdAt": "2026-12-07T22:11:38Z"
-    },
-    {
-      "name": "iOS CI",
-      "branch": "42-scanner-mia",
-      "status": "completed",
-      "conclusion": "cancelled",
-      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/47925694785",
-      "createdAt": "2026-12-07T21:41:17Z"
-    },
-    {
-      "name": "Backend API checks",
-      "branch": "main",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/Aesthelity-Team/Aesthelity/actions/runs/47920704851",
-      "createdAt": "2026-12-07T21:15:00Z"
     }
   ],
   "graph": {
@@ -1656,7 +1656,7 @@
       {
         "name": "1-curated-demo-product-set",
         "sha": "212ccc5083adcc50058db9f0e263a5213e52e5cd",
-        "behind": 240,
+        "behind": 242,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1665,7 +1665,7 @@
       {
         "name": "10-rt-01-sample-am-pm-routines",
         "sha": "19064b713badc0748d66ea501baf93b6fc2f9b9b",
-        "behind": 234,
+        "behind": 236,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1674,7 +1674,7 @@
       {
         "name": "103-be01-backend-auth",
         "sha": "644ce6b16c6a0a0e62f58c5e9575dceda13db1f0",
-        "behind": 162,
+        "behind": 164,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1683,7 +1683,7 @@
       {
         "name": "114-demo-references",
         "sha": "ef62e17d3f2c3014d5cfbe9580abe97797a72168",
-        "behind": 111,
+        "behind": 113,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1692,7 +1692,7 @@
       {
         "name": "114-ios-findings",
         "sha": "672de38667364a7991d9a522e49f9f6bac0aa7c6",
-        "behind": 118,
+        "behind": 120,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1701,7 +1701,7 @@
       {
         "name": "114-wire-ai-analysis",
         "sha": "d5c9a0a1e6f7b71b353d26ddf252bfe830ef5943",
-        "behind": 117,
+        "behind": 119,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1710,7 +1710,7 @@
       {
         "name": "117-plain-language-results",
         "sha": "47131186bded1b7f1ae7928d1159bbd2d8a9688b",
-        "behind": 109,
+        "behind": 111,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1719,7 +1719,7 @@
       {
         "name": "124-provider-deadline",
         "sha": "adea95f6f68068be775f5986dca9f4003c451793",
-        "behind": 85,
+        "behind": 87,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1728,7 +1728,7 @@
       {
         "name": "23-an03-input-prep",
         "sha": "c6abb828fedc5f133adf9f608a1797c1a8746c51",
-        "behind": 175,
+        "behind": 177,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1737,7 +1737,7 @@
       {
         "name": "26-an06-layering-explanation",
         "sha": "358269e114a9fa778cc01d362e342cd1fcfe3895",
-        "behind": 102,
+        "behind": 104,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1746,7 +1746,7 @@
       {
         "name": "28-backend-data-isolation",
         "sha": "4bcb13b55b010a82da01f37c7340be3b6d60345b",
-        "behind": 154,
+        "behind": 156,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1755,7 +1755,7 @@
       {
         "name": "29-authenticated-api",
         "sha": "3076c2f4c719f676514c80673751bfde85888482",
-        "behind": 126,
+        "behind": 128,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1764,7 +1764,7 @@
       {
         "name": "3-on-01-welcome-first-use",
         "sha": "734741c14ecba313382e3d002020b0014e7e27c9",
-        "behind": 244,
+        "behind": 246,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1773,7 +1773,7 @@
       {
         "name": "40-qa02-integration-verification",
         "sha": "af85772ba1f85ffcbc7a8280821c5a44ff15f06d",
-        "behind": 101,
+        "behind": 103,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1782,7 +1782,7 @@
       {
         "name": "40-remove-mock-safety-claims",
         "sha": "09c4daaa36d07ad41438124055689471c8b1c4ad",
-        "behind": 84,
+        "behind": 86,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1791,7 +1791,7 @@
       {
         "name": "42-camera-ocr-capture",
         "sha": "d0d2236b6401b9130da4555989b45d427cd90fb3",
-        "behind": 39,
+        "behind": 41,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1800,16 +1800,25 @@
       {
         "name": "42-scanner-mia",
         "sha": "21d576400b81c4ec96855f61d99f2f0b8d4e5019",
-        "behind": 3,
+        "behind": 5,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
         "url": "https://github.com/Aesthelity-Team/Aesthelity/tree/42-scanner-mia"
       },
       {
+        "name": "42-scanner-reland",
+        "sha": "6d449a4e7fdffb715049f57a3ebc7e4df94d0b71",
+        "behind": 1,
+        "ahead": 0,
+        "kind": "branch",
+        "prNumber": null,
+        "url": "https://github.com/Aesthelity-Team/Aesthelity/tree/42-scanner-reland"
+      },
+      {
         "name": "43-journal-mia",
         "sha": "62b73a3e0ddd1881ff17fdf398956caa29116d12",
-        "behind": 29,
+        "behind": 31,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1818,7 +1827,7 @@
       {
         "name": "82-firestore-catalog-setup",
         "sha": "db44ffea14037cfe8c37a96f870fddd56ff9c553",
-        "behind": 210,
+        "behind": 212,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1827,7 +1836,7 @@
       {
         "name": "96-harden-analysis-entry",
         "sha": "39378714ed354a662a4b45c78a3ed3d837d664ef",
-        "behind": 163,
+        "behind": 165,
         "ahead": 2,
         "kind": "branch",
         "prNumber": null,
@@ -1836,7 +1845,7 @@
       {
         "name": "97-ai-analysis-contract",
         "sha": "5cbf3d074557367ca526264d6a059250b0ab1e52",
-        "behind": 163,
+        "behind": 165,
         "ahead": 1,
         "kind": "branch",
         "prNumber": null,
@@ -1845,7 +1854,7 @@
       {
         "name": "98-ai-ingredient-normalization",
         "sha": "c604c99fffab2663bec74c9c060728513e198d46",
-        "behind": 162,
+        "behind": 164,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1854,7 +1863,7 @@
       {
         "name": "98-alias-mappings",
         "sha": "b08df88d9ae641dd5ad38f796b76f5dbe75f40fa",
-        "behind": 134,
+        "behind": 136,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1863,7 +1872,7 @@
       {
         "name": "99-ai-analysis-engine",
         "sha": "b5afa1a093a8136fbdf5a829145b5c37f28b3733",
-        "behind": 129,
+        "behind": 131,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1872,7 +1881,7 @@
       {
         "name": "Belleairr-DevNotes",
         "sha": "d9412faa96d5bab242672bfd70a1a92ede88a2ee",
-        "behind": 266,
+        "behind": 268,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1881,7 +1890,7 @@
       {
         "name": "Belleairr-Unfinished-but-Updated-README",
         "sha": "00dea3404e93f896754c15369371adcb6da79193",
-        "behind": 262,
+        "behind": 264,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1890,7 +1899,7 @@
       {
         "name": "Belleairr-updated-sprint-tabel",
         "sha": "f1be2cfaedba6b5b250067e7de5c734b9dd0e8aa",
-        "behind": 264,
+        "behind": 266,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1899,7 +1908,7 @@
       {
         "name": "agent-mode",
         "sha": "7e51febc28bdc7b8c7c4b430f3d6559637e1a17e",
-        "behind": 77,
+        "behind": 79,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1908,7 +1917,7 @@
       {
         "name": "agent-redesign",
         "sha": "1381cb03edcdd8ccc13bcfb303a266c6bb47ad01",
-        "behind": 69,
+        "behind": 71,
         "ahead": 2,
         "kind": "branch",
         "prNumber": null,
@@ -1917,7 +1926,7 @@
       {
         "name": "an-02-approved-rules",
         "sha": "f2b178a202d7b929937cdca121fc1ee525fff2b2",
-        "behind": 163,
+        "behind": 165,
         "ahead": 1,
         "kind": "branch",
         "prNumber": null,
@@ -1926,7 +1935,7 @@
       {
         "name": "an-04-plain-language",
         "sha": "dd297314bdb85ce82fbd196c9127d433b4f136b6",
-        "behind": 133,
+        "behind": 135,
         "ahead": 1,
         "kind": "branch",
         "prNumber": null,
@@ -1935,7 +1944,7 @@
       {
         "name": "anthropic-agent",
         "sha": "6ff6c9cb3adb14d29732612f2e5640dce5d02fbe",
-        "behind": 79,
+        "behind": 81,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1944,7 +1953,7 @@
       {
         "name": "codex/simplify-ios-ci",
         "sha": "cfe26a876194e53d35ab844cb4caa2777fae6bee",
-        "behind": 212,
+        "behind": 214,
         "ahead": 3,
         "kind": "branch",
         "prNumber": null,
@@ -1952,9 +1961,9 @@
       },
       {
         "name": "docs/46-handoff",
-        "sha": "516cdb3e952c3012cbdf6e58e43e54d677aed497",
-        "behind": 28,
-        "ahead": 2,
+        "sha": "a1b7692ac2437492234ab8d49b853c4c860714f0",
+        "behind": 0,
+        "ahead": 3,
         "kind": "branch",
         "prNumber": null,
         "url": "https://github.com/Aesthelity-Team/Aesthelity/tree/docs/46-handoff"
@@ -1962,7 +1971,7 @@
       {
         "name": "docs/update-sprint-table",
         "sha": "07c24557ce36b22baacb9b24d631cd6329f59c91",
-        "behind": 267,
+        "behind": 269,
         "ahead": 1,
         "kind": "branch",
         "prNumber": null,
@@ -1971,7 +1980,7 @@
       {
         "name": "ex01-explore",
         "sha": "a83c3401746933644ece47a4396c3b6dbb998e1a",
-        "behind": 14,
+        "behind": 16,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1980,7 +1989,7 @@
       {
         "name": "ingredient-explanations",
         "sha": "35d4a08f19e6bd3fc74676c5941ba04e9212c527",
-        "behind": 68,
+        "behind": 70,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1989,7 +1998,7 @@
       {
         "name": "lb01-library-backend",
         "sha": "9f291263507636375dbfb761798fc6318446a734",
-        "behind": 34,
+        "behind": 36,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -1997,7 +2006,7 @@
       },
       {
         "name": "main",
-        "sha": "342b325cf1c3d3bf3afd4e0a9a2f87faa97a5ce9",
+        "sha": "9508bd29cdf67b3696c13076da83bb048cd4ec17",
         "behind": 0,
         "ahead": 0,
         "kind": "branch",
@@ -2007,7 +2016,7 @@
       {
         "name": "mia/an02-firestore-clean",
         "sha": "bf10e615d5c5d7c99b63432ad3be6440f8b5d642",
-        "behind": 152,
+        "behind": 154,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -2016,7 +2025,7 @@
       {
         "name": "mia/an02-firestore-references",
         "sha": "b6b7d69320d360b3f0749d63914416e84229a69a",
-        "behind": 158,
+        "behind": 160,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -2025,7 +2034,7 @@
       {
         "name": "mia/an05-analysis-coverage",
         "sha": "f6aa21393b84638f616d752fd5c796b3e4866916",
-        "behind": 89,
+        "behind": 91,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -2034,7 +2043,7 @@
       {
         "name": "mia/google-password-reset",
         "sha": "0f76d89789def307fd52b44f9d36f19566451841",
-        "behind": 160,
+        "behind": 162,
         "ahead": 2,
         "kind": "branch",
         "prNumber": null,
@@ -2043,7 +2052,7 @@
       {
         "name": "mia/liza-auth-base",
         "sha": "84f53e96477afb6d70254ec4b68faa060c6a470f",
-        "behind": 160,
+        "behind": 162,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -2052,7 +2061,7 @@
       {
         "name": "pl-04-api-data-contract",
         "sha": "6765dd4b0358c603bb20d6a3e8ac94c99532b4c5",
-        "behind": 208,
+        "behind": 210,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -2060,9 +2069,9 @@
       },
       {
         "name": "PR #137 \u00b7 Aesthelity-Team/docs/46-handoff",
-        "sha": "516cdb3e952c3012cbdf6e58e43e54d677aed497",
-        "behind": 28,
-        "ahead": 2,
+        "sha": "a1b7692ac2437492234ab8d49b853c4c860714f0",
+        "behind": 0,
+        "ahead": 3,
         "kind": "pull-request",
         "prNumber": 137,
         "url": "https://github.com/Aesthelity-Team/Aesthelity/pull/137"
@@ -2070,7 +2079,7 @@
       {
         "name": "profile-allergens",
         "sha": "3a699c900ab4deeb6b517416ffed73c19781918f",
-        "behind": 78,
+        "behind": 80,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -2079,7 +2088,7 @@
       {
         "name": "recognized-ingredients",
         "sha": "0e57582fb6a0235a2272d628ca3018b1e2a1e125",
-        "behind": 76,
+        "behind": 78,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -2088,7 +2097,7 @@
       {
         "name": "revert-139-42-scanner-mia",
         "sha": "df5c40dc620f66c75e121e9f93102d5f7cc9c1df",
-        "behind": 1,
+        "behind": 3,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -2097,7 +2106,7 @@
       {
         "name": "settings-and-privacy",
         "sha": "69f0d909fc5fb5252207718901439d1ef1fc9360",
-        "behind": 67,
+        "behind": 69,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -2106,7 +2115,7 @@
       {
         "name": "sprint-2",
         "sha": "5479d6ed42c0a9d9b2b6665c17801e553f7427a3",
-        "behind": 205,
+        "behind": 207,
         "ahead": 0,
         "kind": "branch",
         "prNumber": null,
@@ -2114,6 +2123,35 @@
       }
     ],
     "commits": [
+      {
+        "sha": "a1b7692ac2437492234ab8d49b853c4c860714f0",
+        "parents": [
+          "516cdb3e952c3012cbdf6e58e43e54d677aed497",
+          "9508bd29cdf67b3696c13076da83bb048cd4ec17"
+        ],
+        "author": "Gaurav Pandey",
+        "date": "2026-12-08T12:40:50-08:00",
+        "subject": "Merge branch 'main' into docs/46-handoff"
+      },
+      {
+        "sha": "9508bd29cdf67b3696c13076da83bb048cd4ec17",
+        "parents": [
+          "342b325cf1c3d3bf3afd4e0a9a2f87faa97a5ce9",
+          "6d449a4e7fdffb715049f57a3ebc7e4df94d0b71"
+        ],
+        "author": "najihsherif",
+        "date": "2026-12-08T11:21:57-08:00",
+        "subject": "Merge pull request #142 from Aesthelity-Team/42-scanner-reland"
+      },
+      {
+        "sha": "6d449a4e7fdffb715049f57a3ebc7e4df94d0b71",
+        "parents": [
+          "342b325cf1c3d3bf3afd4e0a9a2f87faa97a5ce9"
+        ],
+        "author": "Mia Carter",
+        "date": "2026-12-08T10:21:42-08:00",
+        "subject": "Re-land scanner review hand-off on top of current main (#42)"
+      },
       {
         "sha": "342b325cf1c3d3bf3afd4e0a9a2f87faa97a5ce9",
         "parents": [
@@ -3373,34 +3411,6 @@
         "author": "Mia Carter",
         "date": "2026-11-17T23:38:43-08:00",
         "subject": "AN-03: add grounded AI feedback layer"
-      },
-      {
-        "sha": "dd297314bdb85ce82fbd196c9127d433b4f136b6",
-        "parents": [
-          "e65be911683bbfa5aede36a1b1924a88379951b3"
-        ],
-        "author": "Liza Grande",
-        "date": "2026-11-18T00:46:28-08:00",
-        "subject": "AN-04: Plain language analysis results, affected products, and severity display"
-      },
-      {
-        "sha": "e65be911683bbfa5aede36a1b1924a88379951b3",
-        "parents": [
-          "0c916f458301628ff108f617d179083b4b4fd091",
-          "b08df88d9ae641dd5ad38f796b76f5dbe75f40fa"
-        ],
-        "author": "Mia Carter",
-        "date": "2026-11-17T23:34:27-08:00",
-        "subject": "Merge pull request #112 from Aesthelity-Team/98-alias-mappings"
-      },
-      {
-        "sha": "b08df88d9ae641dd5ad38f796b76f5dbe75f40fa",
-        "parents": [
-          "adf9851aa75908befcf6fd64a806789666ea15b0"
-        ],
-        "author": "Gaurav Pandey",
-        "date": "2026-11-17T22:51:01-08:00",
-        "subject": "Fix routine UI test onboarding setup"
       }
     ],
     "limit": 140,
