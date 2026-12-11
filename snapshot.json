@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-10T05:59:20.379847+00:00",
+  "capturedAt": "2026-12-11T07:50:26.285299+00:00",
   "repo": "Aesthelity-Team/Aesthelity",
   "issues": [
     {
@@ -1222,7 +1222,7 @@
       "title": "QA-04\u2013QA-05: Offline resilience, & handoff",
       "code": "QA-04",
       "sprint": "later-queue",
-      "state": "OPEN",
+      "state": "CLOSED",
       "url": "https://github.com/Aesthelity-Team/Aesthelity/issues/46",
       "owners": [
         "Belleairr",
@@ -1231,8 +1231,8 @@
       ],
       "points": 10,
       "proposed": false,
-      "closedAt": null,
-      "updatedAt": "2026-12-01T10:05:09Z",
+      "closedAt": "2026-12-10T07:15:53Z",
+      "updatedAt": "2026-12-10T07:15:53Z",
       "prs": [],
       "module": "QA"
     },
@@ -1316,7 +1316,7 @@
       "title": "QA-03: Accessibility compliance checks",
       "code": "QA-03",
       "sprint": "sprint-4",
-      "state": "OPEN",
+      "state": "CLOSED",
       "url": "https://github.com/Aesthelity-Team/Aesthelity/issues/52",
       "owners": [
         "lizagrande",
@@ -1324,8 +1324,8 @@
       ],
       "points": 5,
       "proposed": false,
-      "closedAt": null,
-      "updatedAt": "2026-12-01T10:04:31Z",
+      "closedAt": "2026-12-10T07:15:43Z",
+      "updatedAt": "2026-12-10T07:15:43Z",
       "prs": [],
       "module": "QA"
     },
