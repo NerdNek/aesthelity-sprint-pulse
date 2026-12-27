@@ -1,5 +1,5 @@
 window.SPRINT_SNAPSHOT = {
-  "capturedAt": "2026-12-26T23:09:31.166262+00:00",
+  "capturedAt": "2026-12-27T07:53:07.063167+00:00",
   "repo": "Aesthelity-Team/Aesthelity",
   "issues": [
     {
